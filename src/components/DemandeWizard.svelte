@@ -280,7 +280,7 @@
         </div>
       {:else if step === 2}
         <h2 class="heading-lg">Pièces justificatives</h2>
-        <p class="caption">Prenez une photo nette avec votre téléphone. Formats acceptés : photo, PDF. Les fichiers sont compressés pour économiser vos données.</p>
+        <p class="caption">Joignez une image ou un PDF pour chaque justificatif. En démonstration, seul le nom du fichier est conservé sur cet appareil.</p>
         <ul class="up-list">
           {#each service.pieces as p, i}
             <li class:ok={pieces[i]}>
@@ -300,8 +300,8 @@
                     <Icon name="camera" size={16} /> Photo
                     <input type="file" accept="image/*" capture="environment" class="sr-only" onchange={(e) => onFile(i, e)} />
                   </label>
-                  <label class="btn btn-ghost btn-sm">
-                    <Icon name="upload" size={16} /> Fichier
+                  <label class="upload-control">
+                    <Icon name="upload" size={20} /> Choisir un fichier
                     <input type="file" accept="image/*,application/pdf" class="sr-only" onchange={(e) => onFile(i, e)} />
                   </label>
                   <button type="button" class="link demo" onclick={() => demoPiece(i)}>Exemple (démo)</button>
@@ -400,6 +400,8 @@
 {/if}
 
 <style>
+  .upload-control {display:inline-flex;align-items:center;gap:8px;border:1px solid #17523f;border-bottom:3px solid #17523f;background:#edf4ef;color:#124c39;min-height:44px;padding:8px 12px;font-size:1rem;font-weight:600;cursor:pointer}
+  .upload-control:focus-within {outline:2px solid #17523f;outline-offset:3px}
   .steps {
     list-style: none;
     padding: 0;

@@ -1,5 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import PageActions from '../../components/PageActions.astro';
 import Icon from '../../components/Icon.astro';
 import { SERVICES, CATEGORIES, montant, montantEstIndicatif, type Service } from '../../data/services';
 
@@ -27,6 +28,7 @@ const dispo = s.en_ligne === 'disponible';
       </div>
       <h1 class="display-xl">{s.titre}</h1>
       <p class="body-lg">{s.description}</p>
+      <PageActions />
     </div>
   </section>
 

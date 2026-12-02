@@ -1,0 +1,17 @@
+---
+import birth from 'remixicon/icons/Document/file-text-line.svg?raw';
+import calendar from 'remixicon/icons/Business/calendar-line.svg?raw';
+import folder from 'remixicon/icons/Document/folder-open-line.svg?raw';
+import report from 'remixicon/icons/Business/flag-line.svg?raw';
+import pin from 'remixicon/icons/Map/map-pin-line.svg?raw';
+import search from 'remixicon/icons/System/search-line.svg?raw';
+import pdf from 'remixicon/icons/System/download-line.svg?raw';
+import print from 'remixicon/icons/Business/printer-line.svg?raw';
+import share from 'remixicon/icons/System/share-line.svg?raw';
+import listen from 'remixicon/icons/Media/volume-up-line.svg?raw';
+import town from 'remixicon/icons/Buildings/government-line.svg?raw';
+const shapes = { birth, calendar, folder, report, pin, search, pdf, print, share, listen, town };
+interface Props { name: keyof typeof shapes }
+---
+<span aria-hidden="true" class="mark" set:html={shapes[Astro.props.name]} />
+<style>.mark{display:inline-flex;width:1.35em;height:1.35em;flex:none}.mark :global(svg){width:100%;height:100%;fill:currentColor}</style>

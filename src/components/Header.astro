@@ -307,3 +307,17 @@ const isActive = (href: string) => path === href || path.startsWith(href + '/');
     font-weight: 600;
   }
 </style>
+<style>
+  .hdr {background:#fff;border-bottom:1px solid #bdcec3}
+  .brand .brand-name {font-weight:750;font-size:1.12rem}
+  .hdr .btn,.dnav a {border-radius:0}
+  .hdr .flag-strip {height:3px}
+  @media(min-width:960px){
+    .hdr-in {height:auto;min-height:96px;display:grid;grid-template-columns:1fr auto;gap:0;padding-top:12px}
+    .brand {grid-column:1;grid-row:1}
+    .actions {grid-column:2;grid-row:1}
+    .dnav {grid-column:1/-1;grid-row:2;margin:7px 0 0;border-top:1px solid #e2e9e4;align-self:end}
+    .dnav a {padding:10px 16px;font-weight:600}
+    .dnav a.active {box-shadow:inset 0 -3px #19523d}
+  }
+</style>

@@ -1,0 +1,89 @@
+---
+import Mark from './DirectoryIcon.astro';
+---
+<aside class="page-actions" aria-label="Outils de la page" data-page-actions>
+  <div class="controls">
+    <button type="button" data-action="listen" aria-pressed="false"><Mark name="listen"/><span data-listen-label>Écouter</span></button>
+    <button type="button" data-action="pdf"><Mark name="pdf"/>PDF</button>
+    <button type="button" data-action="print"><Mark name="print"/>Imprimer</button>
+    <button type="button" data-action="share"><Mark name="share"/>Partager</button>
+  </div>
+  <p aria-live="polite"></p>
+  <input aria-label="Lien à copier" readonly hidden />
+</aside>
+<script>
+  for(const tools of document.querySelectorAll<HTMLElement>('[data-page-actions]')){
+    const status=tools.querySelector('p')!;
+    const listen=tools.querySelector<HTMLButtonElement>('[data-action=listen]')!;
+    const title=document.querySelector('main h1')?.textContent?.trim() || document.title;
+    const blocks=()=>Array.from(document.querySelectorAll<HTMLElement>('main h1,main h2,main h3,main p,main li,main figcaption,main dt,main dd'))
+      .filter(el=>el.getClientRects().length&&!el.closest('[data-page-actions], nav')&&!el.querySelector('li, p, h3'))
+      .map(el=>el.innerText.trim().replace(/\s+/g,' ')).filter(Boolean);
+    let sequence=0;
+    function stop(){
+      sequence++;
+      window.speechSynthesis?.cancel();
+      listen.setAttribute('aria-pressed','false');
+      listen.querySelector('[data-listen-label]')!.textContent='Écouter';
+    }
+    addEventListener('pagehide',stop,{once:true});
+    tools.addEventListener('click',async e=>{
+      const btn=(e.target as Element).closest<HTMLButtonElement>('[data-action]');
+      if(!btn) return;
+      status.textContent='';
+      switch(btn.dataset.action){
+        case 'listen':{
+          if(!('speechSynthesis' in window)){status.textContent='La lecture vocale est indisponible sur ce navigateur.';return}
+          if(listen.getAttribute('aria-pressed')==='true'){stop();return}
+          listen.setAttribute('aria-pressed','true');listen.querySelector('[data-listen-label]')!.textContent='Arrêter';
+          const parts=blocks(), token=++sequence;
+          function read(i:number){
+            if(token!==sequence) return;
+            if(i>=parts.length){stop();return}
+            const speech=new SpeechSynthesisUtterance(parts[i]);
+            speech.lang='fr-FR';speech.onend=()=>read(i+1);
+            speech.onerror=()=>{if(token===sequence){stop();status.textContent='Lecture interrompue ou voix française indisponible.'}};
+            window.speechSynthesis.speak(speech);
+          }
+          read(0);break;
+        }
+        case 'print': window.print();break;
+        case 'share':{
+          try{
+            if(navigator.share){await navigator.share({title,url:location.href});return}
+            await navigator.clipboard.writeText(location.href);status.textContent='Lien copié.';
+          }catch(err){
+            if((err as Error).name==='AbortError')return;
+            const link=tools.querySelector('input')!;link.value=location.href;link.hidden=false;link.select();
+            status.textContent='Copiez le lien sélectionné.';
+          }
+          break;
+        }
+        case 'pdf':{
+          btn.disabled=true;
+          try{
+            const {jsPDF}=await import('jspdf');
+            const doc=new jsPDF();let y=20;
+            doc.setFontSize(16);doc.text('Mairie Connect',18,y);y+=12;doc.setFontSize(11);
+            for(const paragraph of blocks()){
+              const lines=doc.splitTextToSize(paragraph.replace(/[’‘]/g,"'").replace(/[–—]/g,'-'),174) as string[];
+              for(const line of lines){if(y>277){doc.addPage();y=20}doc.text(line,18,y);y+=5.5}
+              y+=3;
+            }
+            doc.setProperties({title});doc.save('mairie-connect-'+(location.pathname.split('/').filter(Boolean).pop()||'accueil')+'.pdf');
+          }catch{status.textContent='Téléchargement indisponible. Vous pouvez enregistrer un PDF avec « Imprimer ».'}
+          finally{btn.disabled=false}
+        }
+      }
+    });
+  }
+</script>
+<style>
+  .page-actions {margin-block:12px;color:#19533e}
+  .controls {display:flex;flex-wrap:wrap;gap:4px 12px}
+  .controls button {font:inherit;font-size:.88rem;font-weight:620;display:inline-flex;align-items:center;gap:6px;color:inherit;background:transparent;border:0;min-height:42px;padding:4px;cursor:pointer}
+  .controls button:hover,.controls button[aria-pressed=true] {text-decoration:underline;background:#edf5ef}
+  p {margin:0;font-size:.9rem}
+  input {width:100%;font:inherit}
+  @media print {.page-actions,:global(header),:global(footer),:global(.bnav),:global(#consent),:global(#splash),:global(.filters),:global(.tools-row){display:none!important}}
+</style>

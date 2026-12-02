@@ -1,0 +1,59 @@
+---
+import Mark from './DirectoryIcon.astro';
+import { ARRONDISSEMENTS_BANGUI } from '../data/elus';
+import data from '../../public/data/carte.json';
+const places = [
+  { title:'Hôtel de ville de Bangui', sub:'Mairie centrale', town:'Bangui', href:'/mairie', terms:'Bangui centre', coords:data.bangui.centre },
+  { title:'Mairie de Bimbo', sub:'Mairie communale', town:'Bimbo', href:'/carte?arr=bimbo', terms:data.bimbo.quartiers.map(q => q[0]).join(' '),coords:data.bimbo.centre },
+  ...ARRONDISSEMENTS_BANGUI.map(a => {
+    const geo=data.bangui.arrondissements.find(g=>g.numero===a.numero);
+    return {title:'Mairie du '+(a.numero===1?'1er':a.numero+'e')+' arrondissement', sub:'Mairie d’arrondissement', town:'Bangui', href:'/carte?arr='+a.numero, terms:[a.note, ...(geo?.quartiers.map(q=>q[0])??[])].join(' '),coords:geo?.centre??[]}
+  }),
+];
+---
+<section class="container book section" id="annuaire"><div class="book-head"><p class="overline"><span></span>Annuaire municipal</p><h2>Trouver ma mairie</h2></div>
+  <div class="book-grid">
+    <form id="place-filter" class="filters"><h3>Filtrer les résultats</h3><label for="town-filter">Commune</label>
+      <select id="town-filter"><option value="">Toutes les communes</option><option>Bangui</option><option>Bimbo</option></select>
+      <label for="place-name">Quartier ou arrondissement</label><input type="search" id="place-name" placeholder="Ex. Boy-Rabé" />
+      <button class="solid" type="submit">Filtrer</button>
+      <button type="button" class="locate" id="near-place"><Mark name="pin"/> Utiliser ma position</button><p role="status" id="location-status"></p>
+    </form>
+    <div><p class="result-count" aria-live="polite" id="places-count">{places.length} mairies référencées</p>
+      <ul class="places">{places.map(p=><li data-place data-town={p.town} data-search={p.title+' '+p.town+' '+p.terms} data-coords={p.coords.join(',')}><a href={p.href}><Mark name="town"/><span><small>{p.sub} · {p.town}</small><strong>{p.title}</strong></span></a></li>)}</ul>
+      <button id="more-places" type="button" class="outline" hidden>Afficher les résultats suivants</button>
+    </div>
+  </div>
+</section>
+<script>
+  const byId = <T extends HTMLElement>(id:string) => document.getElementById(id) as T;
+  const list=document.querySelector<HTMLUListElement>('.places')!;
+  const rows=Array.from(list.querySelectorAll<HTMLElement>('[data-place]'));
+  const normalize=(s:string)=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[-’']/g,' ');
+  let matches=rows;
+  let limit=4;
+  function display(){
+    for(const row of rows) row.hidden=!matches.slice(0,limit).includes(row);
+    byId('more-places').hidden=matches.length<=limit;
+    byId('places-count').textContent=matches.length===0?'Aucune mairie trouvée. Essayez une autre recherche.':matches.length+' mairie'+(matches.length===1?' référencée':'s référencées');
+  }
+  byId('place-filter').addEventListener('submit',e=>{
+    e.preventDefault();
+    const town=byId<HTMLSelectElement>('town-filter').value;
+    const words=normalize(byId<HTMLInputElement>('place-name').value.trim()).split(/\s+/);
+    matches=rows.filter(r=>(!town||r.dataset.town===town)&&words.every(w=>normalize(r.dataset.search!).includes(w)));
+    rows.forEach(r=>list.append(r));limit=4;byId('location-status').textContent='';display();
+  });
+  byId('more-places').addEventListener('click',()=>{const next=matches[limit];limit+=4;display();next?.querySelector('a')?.focus()});
+  byId('near-place').addEventListener('click',()=>{
+    const status=byId('location-status');
+    if(!window.isSecureContext||!navigator.geolocation){status.textContent='La localisation nécessite HTTPS ou localhost. Vous pouvez chercher par quartier.';return}
+    status.textContent='Recherche de votre position…';
+    navigator.geolocation.getCurrentPosition(({coords})=>{
+      const distance=(r:HTMLElement)=>{if(!r.dataset.coords)return Infinity;const [lat,lon]=r.dataset.coords.split(',').map(Number);return (lat-coords.latitude)**2+((lon-coords.longitude)*Math.cos(coords.latitude*Math.PI/180))**2};
+      byId<HTMLFormElement>('place-filter').reset();matches=[...rows].sort((a,b)=>distance(a)-distance(b));
+      matches.forEach(r=>list.append(r));limit=4;display();status.textContent='Tri par proximité approximative du centre de chaque secteur.';
+    },()=>{status.textContent='Position indisponible. Vous pouvez chercher par quartier.'},{timeout:8000});
+  });
+  display();
+</script>
