@@ -1,0 +1,17 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Icon from '../../components/Icon.astro';
+import DemandePage from '../../components/DemandePage.svelte';
+---
+
+<Layout title="Mon dossier">
+  <section class="container wrap">
+    <a href="/mon-espace" class="back"><Icon name="arrowLeft" size={18} /> Mes demandes</a>
+    <DemandePage client:load />
+  </section>
+</Layout>
+
+<style>
+  .wrap { max-width: 760px; padding-top: 20px; padding-bottom: 56px; }
+  .back { display: inline-flex; gap: 6px; align-items: center; margin-bottom: 14px; color: var(--ink-2); font-size: 14.5px; }
+</style>

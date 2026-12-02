@@ -1,0 +1,35 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { ACTUALITES } from '../data/elus';
+---
+
+<Layout title="Actualités">
+  <section class="mesh page-head">
+    <div class="container">
+      <p class="eyebrow">Actualités</p>
+      <h1 class="display-xl">La mairie en action</h1>
+      <p class="body-lg">Les dernières nouvelles de la Mairie de Bangui et de ses arrondissements.</p>
+    </div>
+  </section>
+  <section class="container list">
+    {ACTUALITES.map((a) => (
+      <article class="item">
+        <time class="caption tnum">{a.date}</time>
+        <div>
+          <span class="pill pill-neutral">{a.tag}</span>
+          <h2 class="heading-md">{a.titre}</h2>
+          <p class="mute">{a.resume}</p>
+          {a.source && <a href={a.source} target="_blank" rel="noopener" class="caption">Lire la source ↗</a>}
+        </div>
+      </article>
+    ))}
+  </section>
+</Layout>
+
+<style>
+  .list { padding-bottom: 56px; max-width: 860px; }
+  .item { display: grid; gap: 8px; padding: 22px 0; border-bottom: 1px solid var(--hairline); }
+  @media (min-width: 640px) { .item { grid-template-columns: 130px 1fr; gap: 24px; } }
+  .item h2 { margin: 10px 0 6px; }
+  .item p { margin: 0 0 8px; }
+</style>

@@ -1,0 +1,9 @@
+---
+import { svgAll } from '../lib/icons-metier';
+interface Props { name: string; size?: number; class?: string }
+const { name, size = 22, class: cls = '' } = Astro.props;
+---
+<span class={`ico ${cls}`} set:html={svgAll(name, size)} />
+<style>
+  .ico { display: inline-flex; line-height: 0; flex-shrink: 0; }
+</style>

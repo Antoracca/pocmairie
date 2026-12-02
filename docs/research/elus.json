@@ -1,0 +1,191 @@
+{
+  "_meta": {
+    "date_recherche": "2026-12-02",
+    "note": "Données collectées par recherche web. null = introuvable. Les champs 'verification' indiquent le niveau de confiance. Les photos proviennent de médias de presse : droits d'utilisation à obtenir avant mise en production.",
+    "contexte": "Élections groupées (présidentielle, législatives, régionales, municipales) du 28 décembre 2025 ; premières municipales depuis 1988. Les conseillers municipaux élus ont ensuite élu les maires d'arrondissement (3-9 juin 2026) puis le maire de Bangui (17 juin 2026). Les titres 'Président(e) de délégation spéciale' (maires nommés par décret) ont pris fin avec ces élections."
+  },
+  "bangui": {
+    "maire": {
+      "nom": "Prisca Roseline Mano",
+      "nom_complet_variante": "Prisca Roseline Mano Dassé Yabimando (forme utilisée dans le communiqué de la mairie du 8 août 2026, cité par Radio Lengo Songo) ; certains médias écrivent « Manou »",
+      "titre": "Maire de la ville de Bangui (élue par le conseil municipal ; mandat de 7 ans renouvelable)",
+      "depuis": "2026-06-17 (élection) ; installée le 2026-06-19",
+      "election": "Élue le 17 juin 2026 par 30 voix contre 29 face à Adrienne Portia Deya-Abazène (les deux candidates sont du MCU ; Mano avait l'investiture du MCU)",
+      "parti": "Mouvement Cœurs Unis (MCU)",
+      "bio": "Née le 1er janvier 1975 à Bangui (Ecomatin). Cheffe d'entreprise dans le BTP : dirige l'entreprise TOM (fabrication de pavés, location d'engins de travaux publics, production audiovisuelle) et une société de transit ; à l'origine d'une unité de fabrication de pavés dans le 4e arrondissement. Diplômée en gestion des entreprises (RNL). Novice en politique. Première femme élue maire de Bangui et premier maire élu depuis 1988. Priorités annoncées : assainissement, gestion des déchets, voirie, curage des caniveaux, lutte contre les inondations, mobilité, numérisation des services municipaux.",
+      "photo_local": "/images/elus/bangui-maire.jpg",
+      "photo_url": "https://centrafriqueinfos.com/wp-content/uploads/2026/06/Madame-le-maire-1.jpg",
+      "photo_verification": "À VÉRIFIER. Photo intitulée « Madame le maire » (Centrafrique Infos), femme portant l'écharpe tricolore ; même personne que celle portant l'écharpe sur la photo d'installation (ACAP) et reçue par le Président (Lengo Songo). ATTENTION : ACAP, RNL et Ecomatin illustrent l'élection avec le portrait d'une AUTRE femme (lunettes dorées) — identité non tranchée, voir rapport.",
+      "photo_autres": [
+        {"local": "/images/elus/bangui-maire-audience-presidence.jpg", "url": "https://lengosongo.cf/wp-content/uploads/2026/06/Audience-Maire-de-Bangui-FAT-1.jpg", "legende": "Audience au Palais de la Renaissance, 25 juin 2026 (non légendée nominativement)"},
+        {"local": "/images/elus/bangui-bureau-executif-installation.jpg", "url": "https://acap-rca.com/wp-content/uploads/2026/06/IMG-20260620-WA0062.jpg", "legende": "Installation du bureau exécutif, 19 juin 2026 (photo de groupe, personnes non légendées)"}
+      ],
+      "source": [
+        "https://acap-rca.com/2026/06/20/bangui-prisca-roseline-mano-elue-maire-de-la-capitale-par-le-college-des-conseillers-municipaux/",
+        "https://acap-rca.com/2026/06/20/bangui-le-nouveau-bureau-executif-de-la-mairie-officiellement-installe/",
+        "https://www.radiondekeluka.org/101595-municipalite-prisca-roseline-mano-elue-maire-de-bangui",
+        "https://www.radiondekeluka.org/101568-municipalite-de-bangui-deux-femmes-en-lice-pour-diriger-la-capitale",
+        "https://ecomatin.net/republique-centrafricaine-prisca-roseline-mano-devient-le-premier-maire-elu-de-bangui-depuis-1988",
+        "https://lengosongo.cf/2026/06/18/prisca-roseline-mano-elue-maire-de-la-ville-de-bangui/",
+        "https://lengosongo.cf/2026/08/11/accident-tragique-de-la-rue-des-soeurs-a-bimbo-la-mairie-de-bangui-exprime-sa-compassion-aux-familles-des-victimes/"
+      ]
+    },
+    "adjoints": [
+      {
+        "rang": 1,
+        "nom": "Rolly Christian Beya",
+        "variantes": "« Ghislain Rolly Beya » (ACAP, article d'installation) ; « BEYA MENEGOPA Rolly Christian » (liste provisoire ANE, tête de liste indépendante, 2e arrondissement)",
+        "fonction": "Premier adjoint au maire (appelé aussi « vice-président » par Radio Lengo Songo)",
+        "verification": "Fonction confirmée (ACAP x2) ; prénom à vérifier (Rolly Christian vs Ghislain Rolly)",
+        "photo_local": null,
+        "source": [
+          "https://acap-rca.com/2026/06/20/bangui-prisca-roseline-mano-elue-maire-de-la-capitale-par-le-college-des-conseillers-municipaux/",
+          "https://acap-rca.com/2026/06/20/bangui-le-nouveau-bureau-executif-de-la-mairie-officiellement-installe/",
+          "https://ane-rca.org/admin/dcm/MUNICIPALE%20RETENU.pdf"
+        ]
+      },
+      {
+        "rang": 2,
+        "nom": "Prisca Diane Ko-Yapendé",
+        "variantes": "« KO YAPENDE née YASSIMBRO Prisca Diane » (liste provisoire ANE, n°2 de la liste MCU du 4e arrondissement)",
+        "fonction": "Deuxième adjointe au maire",
+        "verification": "Confirmée (ACAP x2)",
+        "photo_local": null,
+        "source": [
+          "https://acap-rca.com/2026/06/20/bangui-le-nouveau-bureau-executif-de-la-mairie-officiellement-installe/",
+          "https://ane-rca.org/admin/dcm/MUNICIPALE%20RETENU.pdf"
+        ]
+      },
+      {
+        "rang": 3,
+        "nom": "Junior Adonis Vidakpa",
+        "fonction": "Troisième adjoint au maire",
+        "verification": "Confirmé (ACAP x2)",
+        "photo_local": null,
+        "source": [
+          "https://acap-rca.com/2026/06/20/bangui-le-nouveau-bureau-executif-de-la-mairie-officiellement-installe/"
+        ]
+      }
+    ],
+    "sg": {
+      "nom": "David Gbeti",
+      "titre": "Secrétaire général de la mairie de Bangui",
+      "verification": "Attesté en août 2024, janvier 2026, avril 2026 et le 20 juin 2026. Maintien en poste après l'installation de la nouvelle équipe NON VÉRIFIÉ.",
+      "photo_url": "https://oubanguimedias.com/wp-content/uploads/2026/01/Conference-de-presse-du-secretaire-general-de-la-mairie-de-Bangui-David-Gbeti.jpg",
+      "photo_local": null,
+      "source": [
+        "https://oubanguimedias.com/2026/01/14/mairie-de-bangui-apres-le-depart-demile-gros-raymand-nakombo-le-secretaire-general-david-gbeti-denonce-des-detournements-de-fonds/",
+        "https://acap-rca.com/2026/04/29/le-secretaire-general-de-la-mairie-de-bangui-denonce-une-mauvaise-gestion-devant-la-justice/",
+        "https://www.radiondekeluka.org/101758-la-municipalite-de-bangui-prisca-roseline-mano-sera-t-elle-en-mesure-de-surmonter-le-defi",
+        "https://www.radiondekeluka.org/73169-bangui-vague-de-reactions-apres-laugmentation-des-tarifs-des-services-de-la-mairie-le-sg-se-desolidarise-de-linitiative"
+      ]
+    },
+    "conseil_municipal": {
+      "nombre_conseillers": "59 votants lors de l'élection du maire (Lengo Songo, ACAP) ; RNL indique 3 conseillers n'ayant pas voté",
+      "mandat": "7 ans renouvelable",
+      "source": "https://lengosongo.cf/2026/06/18/prisca-roseline-mano-elue-maire-de-la-ville-de-bangui/"
+    },
+    "historique": [
+      {"nom": "Marie Léontine Yangba Wéyébona-Bona", "variantes": "« Léontine Weye Bonabona » (Wikipédia, RNL), « Mme Yamba, vice-présidente » (Oubangui Médias, janv. 2026)", "titre": "Présidente (intérimaire) de la délégation spéciale", "periode": "Intérim après la mise en disponibilité de Nakombo (oct. 2025 selon Bénin Web TV ; « mars 2026 » selon Wikipédia/Afrique sur 7) jusqu'au 19 juin 2026", "verification": "Dates de début contradictoires", "source": ["https://acap-rca.com/2026/06/20/bangui-le-nouveau-bureau-executif-de-la-mairie-officiellement-installe/", "https://fr.wikipedia.org/wiki/Liste_des_maires_de_Bangui", "https://beninwebtv.bj/centrafrique-le-maire-de-bangui-empeche-dentrer-dans-sa-mairie-par-une-partie-du-personnel/"]},
+      {"nom": "Émile Gros Raymond Nakombo", "titre": "Président de la délégation spéciale de la ville de Bangui (nommé par décret)", "periode": "Nommé le 5 mai 2016 (en fonction le 6 mai 2016) – mis en disponibilité en octobre 2025 pour les législatives ; empêché de reprendre son poste par le personnel le 20 avril 2026", "bio": "Né le 3 décembre 1956 à Berbérati ; issu du RDC ; candidat à la présidentielle 2011 et 2016.", "source": ["https://en.wikipedia.org/wiki/%C3%89mile_Gros_Raymond_Nakombo", "https://beninwebtv.bj/centrafrique-le-maire-de-bangui-empeche-dentrer-dans-sa-mairie-par-une-partie-du-personnel/", "https://oubanguimedias.com/2026/01/14/mairie-de-bangui-apres-le-depart-demile-gros-raymand-nakombo-le-secretaire-general-david-gbeti-denonce-des-detournements-de-fonds/"]},
+      {"nom": "Hyacinthe Wodobodé", "periode": "2014–2016", "source": "https://fr.wikipedia.org/wiki/Liste_des_maires_de_Bangui"},
+      {"nom": "Catherine Samba-Panza", "periode": "2013–2014", "source": "https://fr.wikipedia.org/wiki/Liste_des_maires_de_Bangui"},
+      {"nom": "Nazaire Yalanga", "periode": "2011–2013", "source": "https://fr.wikipedia.org/wiki/Liste_des_maires_de_Bangui"},
+      {"nom": "Jean-Barkès Gombé-Ketté", "periode": "2003–2011", "source": "https://fr.wikipedia.org/wiki/Liste_des_maires_de_Bangui"},
+      {"nom": "Cécile Guéret", "periode": "2000–2003", "source": "https://fr.wikipedia.org/wiki/Liste_des_maires_de_Bangui"},
+      {"nom": "Joseph Bendounga", "periode": "1997–2000", "source": "https://fr.wikipedia.org/wiki/Liste_des_maires_de_Bangui"}
+    ],
+    "contact": {
+      "adresse": "NON VÉRIFIÉ — Hôtel de ville de Bangui ; une plaquette AIMF (non datée) indique « Rue Valéry Giscard d'Estaing, BP 789 Bangui ». L'adresse « avenue Barthélemy Boganda » n'a pas été confirmée par une source.",
+      "tel": "NON VÉRIFIÉ — +236 21 61 88 24 / +236 21 61 17 96 (plaquette AIMF, non datée, probablement ancienne)",
+      "email": null,
+      "horaires": null,
+      "source": "https://aimf.asso.fr/document/plaquette-adressage-bangui-douala-pointe-noire",
+      "photo_hotel_de_ville_local": "/images/bangui-hotel-de-ville.jpg",
+      "photo_hotel_de_ville_url": "https://www.radiondekeluka.org/wp-content/uploads/2025/08/Mairie-de-Bangui.jpg"
+    },
+    "reseaux": [
+      {"reseau": "Facebook", "nom": "Mairie De Bangui - RCA", "url": "https://www.facebook.com/mairiedebangui/", "officiel": true, "verification": "Probable mais non vérifié : la page se présente comme officielle ; Ndjoni Sango (fév. 2025) cite la « page officielle Facebook » de la mairie sans lien direct.", "source": "https://ndjonisango.com/2025/02/26/rca-reaction-de-la-mairie-de-bangui-sur-le-projet-de-rehabilitation-du-marche-combattant/"},
+      {"reseau": "Facebook", "nom": "Infos Mairie De Bangui", "url": "https://www.facebook.com/people/Infos-Mairie-De-Bangui/100064967311068/", "officiel": false, "verification": "Non vérifié (se dit officielle, a publié un message du PDS en mars 2025)"},
+      {"reseau": "Facebook", "nom": "Mairie de Bangui", "url": "https://www.facebook.com/mairiedebangui.mairie/", "officiel": false, "verification": "Non vérifié"},
+      {"reseau": "Facebook", "nom": "Ville de Bangui", "url": "https://m.facebook.com/Ville-de-Bangui-109713547054164/", "officiel": false, "verification": "Non vérifié"},
+      {"reseau": "X/Twitter", "nom": "Mairie De BANGUI (@MBangui)", "url": "https://x.com/mbangui", "officiel": false, "verification": "Non vérifié (contenu inaccessible sans compte)"},
+      {"reseau": "Site web", "url": "https://villedebangui.cf/", "officiel": false, "verification": "Se présentait comme « site officiel de la ville de Bangui » ; le domaine ne résout plus au 2 décembre 2026 (ENOTFOUND)"},
+      {"reseau": "Site web", "url": "https://mairiedebangui.com/", "officiel": false, "verification": "Affiche seulement une page serveur par défaut « It works! » au 2 décembre 2026"},
+      {"reseau": "YouTube", "url": null, "officiel": null, "verification": "Aucune chaîne trouvée"}
+    ],
+    "arrondissements_note": "Bangui compte 9 arrondissements (et non 8) : le 9e (Landja-Mboko, détaché de Bimbo) a été créé par l'arrêté n°008/21.MADDT.DIRCAB du 12 octobre 2021. Les maires d'arrondissement ont été élus par les conseillers d'arrondissement du 3 au 9 juin 2026.",
+    "arrondissements_note_source": ["https://centrafriquecheck.org/centrafrique-afc-faux-la-ville-de-bangui-ne-totalise-presentement-que-9-arrondissements-et-non-10/", "https://lengosongo.cf/2026/06/08/le-ministere-de-ladministration-du-territoire-installe-progressivement-les-autorites-locales-en-centrafrique/"],
+    "arrondissements": [
+      {"numero": 1, "maire": "Achta Kamine", "detail": "Élue le 8 juin 2026, unique candidate, 6 voix sur 7", "photo_local": null, "source": "https://oubanguimedias.com/2026/06/12/centrafrique-election-des-maires-des-1er-5e-7e-et-9e-arrondissements-de-bangui/"},
+      {"numero": 2, "maire": null, "detail": "Introuvable", "photo_local": null, "source": null},
+      {"numero": 3, "maire": null, "detail": "Résultats des municipales du 3e arrondissement (Bangui-Centre) annulés par le Conseil constitutionnel ; exclu de la phase d'installation de juin 2026. Situation actuelle non trouvée.", "photo_local": null, "source": ["https://lengosongo.cf/2026/06/08/le-ministere-de-ladministration-du-territoire-installe-progressivement-les-autorites-locales-en-centrafrique/", "https://oubanguimedias.com/2026/04/29/centrafrique-le-conseil-constitutionnel-publie-les-resultats-definitifs-des-elections-municipales-a-regionales-du-28-decembre-2025/"]},
+      {"numero": 4, "maire": "Obed Josué Fendakpa", "variantes": "« Fendapka » (Oubangui Médias) ; « FENDAKPA Obed Josué » (liste ANE)", "detail": "MCU ; élu et installé le 3 juin 2026 à l'unanimité (8/8)", "photo_local": "/images/elus/bangui-arr4-arr8-maires.jpg", "photo_note": "Photo double : à gauche le maire du 4e, à droite le maire du 8e (légende Oubangui Médias)", "source": ["https://oubanguimedias.com/2026/06/05/centrafrique-obed-josue-fendapka-et-doning-elus-maires-des-4%E1%B5%89et-8%E1%B5%89arrondissements-de-bangui/", "https://lengosongo.cf/2026/06/08/le-ministere-de-ladministration-du-territoire-installe-progressivement-les-autorites-locales-en-centrafrique/"]},
+      {"numero": 5, "maire": "Alain Guy Blaise Yemo", "variantes": "« Alain Guy Balaise Yemo » (Oubangui Médias) ; « YEMO Alain Guy Blaise », tête de liste MCU (liste ANE)", "detail": "Élu le 8 juin 2026 au bénéfice de l'âge (4 voix contre 4) ; « reconduit » à la tête de la municipalité", "photo_local": null, "source": ["https://oubanguimedias.com/2026/06/12/centrafrique-election-des-maires-des-1er-5e-7e-et-9e-arrondissements-de-bangui/", "https://ane-rca.org/admin/dcm/MUNICIPALE%20RETENU.pdf"]},
+      {"numero": 6, "maire": "Crépin Ngoko-Nzengue", "variantes": "« Ngoko-Zenguet » / « Ngoko-Nzéngué » (RNL) — orthographe non vérifiée", "detail": "Bilan de ses 100 premiers jours publié le 24 novembre 2026 ; date d'élection non trouvée", "photo_local": "/images/elus/bangui-arr6-maire.jpg", "photo_url": "https://www.radiondekeluka.org/wp-content/uploads/2026/11/Ngoko.jpeg", "source": "https://www.radiondekeluka.org/108940-bangui-le-maire-du-6%E1%B5%89-arrondissement-fait-le-bilan-de-ses-100-premiers-jours"},
+      {"numero": 7, "maire": "Sylvie Adama Koligba", "detail": "Élue le 9 juin 2026 à l'unanimité (7/7)", "photo_local": "/images/elus/bangui-arr7-arr9-maires.jpg", "photo_note": "Photo double : à gauche la maire du 7e, à droite la maire du 9e (légende Oubangui Médias)", "source": "https://oubanguimedias.com/2026/06/12/centrafrique-election-des-maires-des-1er-5e-7e-et-9e-arrondissements-de-bangui/"},
+      {"numero": 8, "maire": "Doning Chanel Kobiang", "variantes": "« Doning » (Oubangui Médias)", "detail": "Élu et installé le 3 juin 2026, 6 voix sur 8 face à Mme Moussa", "photo_local": "/images/elus/bangui-arr4-arr8-maires.jpg", "source": ["https://lengosongo.cf/2026/06/08/le-ministere-de-ladministration-du-territoire-installe-progressivement-les-autorites-locales-en-centrafrique/", "https://oubanguimedias.com/2026/06/05/centrafrique-obed-josue-fendapka-et-doning-elus-maires-des-4%E1%B5%89et-8%E1%B5%89arrondissements-de-bangui/"]},
+      {"numero": 9, "nom_arrondissement": "Landja-Mboko", "maire": "Frankie Waradagui Yilingou", "variantes": "« OUARADAGUI Frankie », tête de liste MCU (liste ANE)", "detail": "Élue le 9 juin 2026 (4 voix, 3 candidats)", "photo_local": "/images/elus/bangui-arr7-arr9-maires.jpg", "source": ["https://oubanguimedias.com/2026/06/12/centrafrique-election-des-maires-des-1er-5e-7e-et-9e-arrondissements-de-bangui/", "https://ane-rca.org/admin/dcm/MUNICIPALE%20RETENU.pdf"]}
+    ],
+    "services_attestes": [
+      {"service": "État civil (actes de naissance, authentification, célébration des mariages, certificats de résidence)", "source": "https://www.radiondekeluka.org/73169-bangui-vague-de-reactions-apres-laugmentation-des-tarifs-des-services-de-la-mairie-le-sg-se-desolidarise-de-linitiative"},
+      {"service": "Services techniques (collecte et transport des déchets)", "source": "https://unhabitat.org/sites/default/files/2022/07/bangui_fr.pdf", "verification": "Document 2022, non vérifié en détail"},
+      {"service": "Police municipale (réforme évoquée dans le programme de la candidate Deya-Abazène)", "source": "https://www.radiondekeluka.org/101568-municipalite-de-bangui-deux-femmes-en-lice-pour-diriger-la-capitale"},
+      {"service": "Secrétariat général", "source": "https://oubanguimedias.com/2026/01/14/mairie-de-bangui-apres-le-depart-demile-gros-raymand-nakombo-le-secretaire-general-david-gbeti-denonce-des-detournements-de-fonds/"}
+    ],
+    "services_note": "Aucun organigramme officiel (directions voirie, hygiène, finances/recettes, urbanisme) ni nom de directeur trouvé en ligne.",
+    "actualites": [
+      {"titre": "La Mairie de Bangui organise la course de pirogues du 68e anniversaire de la République", "date": "2026-11-30", "resume": "Organisée par la mairie avec des sponsors sur l'Oubangui, en présence du Président Touadéra ; l'équipage Sobo remporte la Coupe nationale de pirogue 2026, l'équipe du 6e arrondissement termine deuxième.", "source": "https://lengosongo.cf/2026/12/02/68e-anniversaire-de-la-republique-touadera-celebre-les-traditions-nationales-la-mairie-de-bangui-au-coeur-des-festivites/"},
+      {"titre": "Le maire du 6e arrondissement dresse le bilan de ses 100 premiers jours", "date": "2026-11-24", "resume": "Crépin Ngoko-Nzengue revient sur les actions engagées et ses perspectives pour l'arrondissement.", "source": "https://www.radiondekeluka.org/108940-bangui-le-maire-du-6%E1%B5%89-arrondissement-fait-le-bilan-de-ses-100-premiers-jours"},
+      {"titre": "Bangui-Kigali : la maire veut s'inspirer du modèle rwandais", "date": "2026-11-09", "resume": "De retour d'un atelier à Kigali (4-7 novembre) sur la gouvernance à l'ère de l'IA, Prisca Roseline Mano a rencontré son homologue de Kigali et évoqué une coopération, insistant sur la participation citoyenne à la propreté de la ville.", "source": "https://lengosongo.cf/2026/11/09/bangui-kigali-prisca-roseline-mano-veut-sinspirer-du-modele-rwandais-pour-moderniser-la-gouvernance-de-la-capitale-centrafricaine/"},
+      {"titre": "Le PNUD renforce les capacités de la Mairie de Bangui", "date": "2026-09-11", "resume": "Le PNUD a remis du matériel informatique et des fournitures de bureau à la mairie, en présence de sa représentante résidente Zahira Virani, pour moderniser l'administration municipale.", "source": "https://lengosongo.cf/2026/09/12/appui-institutionnel-le-pnud-renforce-les-capacites-de-la-mairie-de-bangui/"},
+      {"titre": "Accident de la « Rue des Sœurs » à Bimbo : la Mairie de Bangui exprime sa compassion", "date": "2026-08-08", "resume": "Communiqué de la maire après l'accident d'un camion-citerne (7 août, près de vingt victimes) appelant les usagers de la route à la vigilance.", "source": "https://lengosongo.cf/2026/08/11/accident-tragique-de-la-rue-des-soeurs-a-bimbo-la-mairie-de-bangui-exprime-sa-compassion-aux-familles-des-victimes/"},
+      {"titre": "La nouvelle équipe municipale reçue par le Président Touadéra", "date": "2026-06-25", "resume": "La maire et ses trois adjoints ont présenté l'état des lieux de la mairie ; la municipalité s'engage à soutenir l'opération de salubrité « Kwa Ti Kôdrô » (chaque samedi).", "source": "https://lengosongo.cf/2026/06/27/la-nouvelle-equipe-dirigeante-de-la-mairie-de-bangui-recue-par-le-president-touadera/"},
+      {"titre": "Installation officielle du bureau exécutif de la mairie", "date": "2026-06-19", "resume": "Le gouverneur du Bas-Oubangui, Éric Sorongope Zoumandji, a installé la maire et ses trois adjoints pour un mandat de sept ans.", "source": "https://acap-rca.com/2026/06/20/bangui-le-nouveau-bureau-executif-de-la-mairie-officiellement-installe/"},
+      {"titre": "Prisca Roseline Mano élue maire de Bangui", "date": "2026-06-17", "resume": "Première maire élue depuis 1988, avec 30 voix contre 29 face à Adrienne Portia Deya-Abazène.", "source": "https://www.radiondekeluka.org/101595-municipalite-prisca-roseline-mano-elue-maire-de-bangui"},
+      {"titre": "Élection des maires d'arrondissement", "date": "2026-06-03/2026-06-09", "resume": "Les conseillers municipaux ont élu les maires des arrondissements (hors 3e, dont les résultats ont été annulés), une première depuis 38 ans.", "source": "https://oubanguimedias.com/2026/06/12/centrafrique-election-des-maires-des-1er-5e-7e-et-9e-arrondissements-de-bangui/"},
+      {"titre": "Le personnel bloque le retour de l'ancien PDS Nakombo", "date": "2026-04-20", "resume": "Mis en disponibilité en octobre 2025, Émile Gros Raymond Nakombo n'a pas pu réintégrer la mairie, bloquée par des agents dénonçant arriérés de salaires et gestion opaque.", "source": "https://beninwebtv.bj/centrafrique-le-maire-de-bangui-empeche-dentrer-dans-sa-mairie-par-une-partie-du-personnel/"},
+      {"titre": "Le secrétaire général dénonce des détournements et annonce des audits", "date": "2026-01-13", "resume": "David Gbeti a présenté un bilan provisoire faisant état d'irrégularités financières sous la gestion précédente ; des audits internes sont en cours.", "source": "https://oubanguimedias.com/2026/01/14/mairie-de-bangui-apres-le-depart-demile-gros-raymand-nakombo-le-secretaire-general-david-gbeti-denonce-des-detournements-de-fonds/"},
+      {"titre": "Hausse contestée des tarifs de l'état civil", "date": "2024-08-29", "resume": "Mariages (20 000 à 50 000 FCFA en semaine) et authentification d'actes de naissance (500 à 1 000 FCFA) voient leurs tarifs plus que doubler ; le SG conteste la procédure.", "source": "https://www.radiondekeluka.org/73169-bangui-vague-de-reactions-apres-laugmentation-des-tarifs-des-services-de-la-mairie-le-sg-se-desolidarise-de-linitiative"}
+    ]
+  },
+  "bimbo": {
+    "statut": "Commune de Bimbo. Depuis le 10 décembre 2020, Bimbo relève de la préfecture de Bangui (et non plus de l'Ombella-M'Poko) ; la liste ANE des municipales 2025 la classe dans la préfecture de Bangui, sous-préfecture de Bangui-Fleuve (« Bimbo Centre (1er ARRD) »). Population estimée : 348 802 hab. (ICASEES, 2021).",
+    "statut_source": ["https://fr.wikipedia.org/wiki/Bimbo_(R%C3%A9publique_centrafricaine)", "https://en.wikipedia.org/wiki/Bimbo,_Central_African_Republic", "https://ane-rca.org/admin/dcm/MUNICIPALE%20RETENU.pdf"],
+    "maire": {
+      "nom": "Armand-Rock Souabiti",
+      "titre": "Maire de la commune de Bimbo (se présente sur affiche comme « 1er Maire de la 7ème République de Bimbo »)",
+      "depuis": null,
+      "depuis_note": "Date d'élection/installation introuvable (présenté comme « nouveau maire » dans un article du 2 novembre 2026 ; probablement élu en 2026 après les municipales du 28 décembre 2025 — non vérifié)",
+      "parti": "MCU (tête de liste MCU pour Bimbo Centre, liste provisoire ANE)",
+      "bio": "Né le 17 janvier 1967 (liste provisoire ANE). Pas d'autre élément biographique fiable trouvé.",
+      "verification": "NON VÉRIFIÉ PAR SOURCE OFFICIELLE : une seule source de presse (Corbeau News, média d'opposition, article critique), corroborée par la photo d'une affiche publique et par la liste ANE des candidats.",
+      "photo_local": "/images/elus/bimbo-maire-affiche.webp",
+      "photo_url": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/07/l-empire-des-publicites-sans-les-uvres-centrafrique-publicite-du-nouveau-maire-de-la-ville-de-bimbo-au-cote-de-l-empereur-touadera.webp",
+      "photo_note": "Photo (400x300) d'une affiche publicitaire montrant le maire aux côtés du Président Touadéra ; recadrage nécessaire, faible résolution",
+      "source": [
+        "https://corbeaunews-centrafrique.org/a-bimbo-le-nouveau-maire-choisit-de-faire-sa-publicite-de-luxe-face-a-lurgence-insalubre-du-marche-public/",
+        "https://ane-rca.org/admin/dcm/MUNICIPALE%20RETENU.pdf"
+      ]
+    },
+    "adjoints": [],
+    "adjoints_note": "Aucun adjoint trouvé",
+    "sg": null,
+    "historique": [
+      {"nom": "Jacqueline Belema", "titre": "Maire intérimaire", "periode": "Arrivée vers novembre 2025 (« il y a à peine trois mois » en février 2026)", "source": "https://oubanguimedias.com/2026/02/09/mairie-de-bimbo-la-maire-jacqueline-belema-accuse-le-personnel-detre-a-lorigine-des-arrieres-de-salaires/"},
+      {"nom": "Jeannette Déa", "titre": "Maire (selon l'infobox Wikipédia, non datée)", "periode": null, "verification": "NON VÉRIFIÉ", "source": "https://fr.wikipedia.org/wiki/Bimbo_(R%C3%A9publique_centrafricaine)"},
+      {"nom": "Odon Omoko-Boumon", "titre": "Président de la délégation spéciale de la commune de Bimbo", "periode": "Attesté de 2018 à 2020 (et cité comme maire en avril 2024)", "source": ["https://www.faapa.info/blog/le-president-de-la-delegation-speciale-de-la-ville-de-bimbo-dresse-le-bilan-des-realisations-de-sa-commune-sous-le-regime-touadera/", "https://www.radiondekeluka.org/35792-la-commune-de-bimbo-et-la-gestion-de-covid-19-le-premier-citoyen-odon-omoko-boumon-esquisse-les-pistes-de-riposte", "https://oubanguimedias.com/2024/04/16/centrafrique-inauguration-du-complexe-de-formation-biblique-et-theologique-de-leglise-elim-a-sabongo/"]}
+    ],
+    "contact": {"adresse": null, "tel": null, "email": null, "horaires": null},
+    "reseaux": [
+      {"reseau": "Facebook", "nom": "Commune De Bimbo", "url": "https://www.facebook.com/communede.bimbo.7/", "officiel": false, "verification": "Non vérifié : profil personnel mentionnant la « Cellule de Communication » de la Mairie de Bimbo (depuis 2019)"},
+      {"reseau": "Facebook", "nom": "Bimbo, Central African Republic", "url": "https://www.facebook.com/profile.php?id=108163695878236", "officiel": false, "verification": "Page non officielle (lieu générique)"}
+    ],
+    "arrondissements": [],
+    "actualites": [
+      {"titre": "Le « nouveau maire » de Bimbo critiqué pour une campagne d'affichage", "date": "2026-11-02", "resume": "Corbeau News reproche à Armand-Rock Souabiti des affiches géantes alors que le marché de Bimbo croule sous les ordures, et évoque un groupe électrogène communal emporté.", "source": "https://corbeaunews-centrafrique.org/a-bimbo-le-nouveau-maire-choisit-de-faire-sa-publicite-de-luxe-face-a-lurgence-insalubre-du-marche-public/"},
+      {"titre": "Grève illimitée du personnel de la mairie de Bimbo", "date": "2026-04-07", "resume": "Les agents réclament 12 mois d'arriérés ; les services d'état civil sont paralysés.", "source": "https://fr.allafrica.com/stories/202604100260.html"},
+      {"titre": "Grève de huit jours pour onze mois d'arriérés", "date": "2026-02-04", "resume": "Le personnel dénonce une gestion opaque ; la maire intérimaire Jacqueline Belema rejette la responsabilité sur les agents.", "source": "https://oubanguimedias.com/2026/02/09/mairie-de-bimbo-la-maire-jacqueline-belema-accuse-le-personnel-detre-a-lorigine-des-arrieres-de-salaires/"}
+    ]
+  }
+}

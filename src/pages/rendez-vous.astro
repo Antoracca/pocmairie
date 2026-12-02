@@ -1,0 +1,16 @@
+---
+import Layout from '../layouts/Layout.astro';
+import RendezVous from '../components/RendezVous.svelte';
+---
+
+<Layout title="Prendre rendez-vous">
+  <section class="mesh page-head">
+    <div class="container narrow">
+      <p class="eyebrow">Fini les files d’attente</p>
+      <h1 class="display-xl">Prendre rendez-vous</h1>
+      <p class="body-lg">Choisissez votre mairie, votre jour et votre heure. Vous êtes reçu à l’heure, sans attendre.</p>
+    </div>
+  </section>
+  <section class="container narrow" style="padding-bottom:56px"><RendezVous client:load /></section>
+</Layout>
+<style>.narrow { max-width: 760px; }</style>

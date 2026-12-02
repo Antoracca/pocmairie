@@ -1,0 +1,14 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Espace from '../../components/Espace.svelte';
+---
+
+<Layout title="Mon espace">
+  <section class="container wrap">
+    <Espace client:load />
+  </section>
+</Layout>
+
+<style>
+  .wrap { max-width: 820px; padding-top: 24px; padding-bottom: 56px; }
+</style>

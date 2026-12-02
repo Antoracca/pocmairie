@@ -1,0 +1,18 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Icon from '../../components/Icon.astro';
+import Notifications from '../../components/Notifications.svelte';
+---
+
+<Layout title="Notifications">
+  <section class="container wrap">
+    <a href="/mon-espace" class="back"><Icon name="arrowLeft" size={18} /> Mon espace</a>
+    <h1 class="display-lg" style="margin-bottom:18px">Notifications</h1>
+    <Notifications client:load />
+  </section>
+</Layout>
+
+<style>
+  .wrap { max-width: 720px; padding-top: 20px; padding-bottom: 56px; }
+  .back { display: inline-flex; gap: 6px; align-items: center; margin-bottom: 14px; color: var(--ink-2); font-size: 14.5px; }
+</style>

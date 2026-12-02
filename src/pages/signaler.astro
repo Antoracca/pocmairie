@@ -1,0 +1,21 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Signaler from '../components/Signaler.svelte';
+---
+
+<Layout title="Signaler un problème">
+  <section class="mesh page-head">
+    <div class="container narrow">
+      <p class="eyebrow">Ma ville, j’en prends soin</p>
+      <h1 class="display-xl">Signaler un problème</h1>
+      <p class="body-lg">Ordures, nid-de-poule, éclairage, caniveau bouché… Prévenez les services techniques en 30 secondes, photo et position à l’appui.</p>
+    </div>
+  </section>
+  <section class="container narrow" style="padding-bottom:56px">
+    <Signaler client:load />
+  </section>
+</Layout>
+
+<style>
+  .narrow { max-width: 820px; }
+</style>

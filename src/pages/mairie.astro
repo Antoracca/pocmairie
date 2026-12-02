@@ -1,0 +1,409 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Icon from '../components/Icon.astro';
+import EluCard from '../components/EluCard.astro';
+import { ELUS, ARRONDISSEMENTS_BANGUI, CONTACTS, RESEAUX } from '../data/elus';
+
+const b = ELUS.bangui;
+const m = ELUS.bimbo;
+const directions = [
+  { i: 'baby', t: 'État civil', d: 'Naissances, mariages, décès, certificats, légalisations' },
+  { i: 'road', t: 'Services techniques', d: 'Voirie, caniveaux, éclairage public, collecte des déchets' },
+  { i: 'coins', t: 'Recettes municipales', d: 'Taxes, droits de place, patentes, marchés' },
+  { i: 'building', t: 'Urbanisme & domaine', d: 'Permis, alignements, occupation du domaine public' },
+  { i: 'trash', t: 'Hygiène & salubrité', d: 'Assainissement, contrôle sanitaire, abattoir' },
+  { i: 'heart', t: 'Action sociale', d: 'Indigence, aide aux familles vulnérables' },
+  { i: 'shield', t: 'Police municipale', d: 'Ordre public, circulation, marchés' },
+  { i: 'file', t: 'Secrétariat général', d: 'Coordination administrative, courrier, archives' },
+];
+const ord = (n: number) => (n === 1 ? '1er' : `${n}e`);
+---
+
+<Layout title="La Mairie" description="L’équipe municipale de Bangui et de Bimbo : la maire, ses adjoints, les arrondissements et les services.">
+  <!-- BANGUI -->
+  <div class="only-bangui">
+    <section class="hero">
+      <img src="/images/bangui-hotel-de-ville.webp" alt="Hôtel de ville de Bangui" width="1280" height="632" class="hero-img" />
+      <div class="hero-shade"></div>
+      <div class="container hero-txt">
+        <p class="eyebrow" style="color:#fff">Ville de Bangui</p>
+        <h1 class="display-xl">La Mairie de Bangui</h1>
+        <p class="body-lg">Capitale de la République centrafricaine · 9 arrondissements · Conseil municipal élu en 2026, une première depuis 1988.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container maire">
+        <div class="maire-photo">
+          <img src="/images/elus/bangui-maire-hero.webp" alt={`${b.maire.nom}, maire de Bangui`} width="960" height="540" loading="eager" />
+        </div>
+        <div>
+          <p class="eyebrow">Madame la Maire</p>
+          <h2 class="display-xl">{b.maire.nom}</h2>
+          <p class="caption">{b.maire.fonction} · depuis {b.maire.depuis}</p>
+          <p class="body-lg">{b.maire.bio}</p>
+          <p class="label" style="margin-top:20px">Priorités annoncées</p>
+          <ul class="prio">
+            {b.priorites?.map((p, i) => <li class:list={{ hl: i === (b.priorites?.length ?? 0) - 1 }}>{p}</li>)}
+          </ul>
+          {b.maire.source && <a href={b.maire.source} target="_blank" rel="noopener" class="caption src">Source : Radio Ndeke Luka</a>}
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-head"><div><p class="eyebrow">Bureau exécutif</p><h2 class="display-lg">Les adjoints au maire</h2></div></div>
+        <div class="grid grid-3">
+          {b.adjoints.map((a) => <div class="card card-tight"><EluCard elu={a} /></div>)}
+        </div>
+        {b.sg && <div class="card card-tight sg"><EluCard elu={b.sg} /></div>}
+        <figure class="install">
+          <img src="/images/elus/bangui-installation.webp" alt="Installation officielle du bureau exécutif de la Mairie de Bangui, 19 juin 2026" width="1040" height="468" loading="lazy" />
+          <figcaption class="caption">Installation officielle du bureau exécutif, 19 juin 2026. Photo : ACAP.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div><p class="eyebrow">Proximité</p><h2 class="display-lg">Les 9 arrondissements</h2><p class="mute">Chaque arrondissement a sa mairie et son maire, élus par les conseillers municipaux en juin 2026.</p></div>
+          <a href="/carte" class="link-arrow">Voir la carte</a>
+        </div>
+        <div class="arr">
+          {
+            ARRONDISSEMENTS_BANGUI.map((a) => (
+              <a href={`/carte?arr=${a.numero}`} class="arr-i card card-link card-tight">
+                <span class="arr-n tnum">{ord(a.numero)}</span>
+                <span class="arr-txt">
+                  <b>{a.maire ?? 'Maire à confirmer'}</b>
+                  <span class="caption">{a.note ?? `Maire du ${ord(a.numero)} arrondissement`}</span>
+                </span>
+              </a>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-head"><div><p class="eyebrow">Organisation</p><h2 class="display-lg">Les services municipaux</h2></div></div>
+        <div class="grid grid-4 dirs">
+          {directions.map((d) => (
+            <div class="card card-tight dir">
+              <span class="icon-box"><Icon name={d.i} /></span>
+              <b>{d.t}</b>
+              <span class="caption">{d.d}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two">
+        <div>
+          <p class="eyebrow">Histoire</p>
+          <h2 class="display-lg">Ils ont dirigé la ville</h2>
+          <ol class="histo">
+            <li class="now"><b>{b.maire.nom}</b><span>Maire élue · 2026 –</span></li>
+            {b.historique.map((h) => <li><b>{h.nom}</b><span>{h.fonction} · {h.depuis}</span></li>)}
+          </ol>
+        </div>
+        <div>
+          <p class="eyebrow">Nous contacter</p>
+          <h2 class="display-lg">Hôtel de ville</h2>
+          <ul class="contact">
+            <li><Icon name="pin" /><span>{CONTACTS.bangui.adresse}</span></li>
+            <li><Icon name="phone" /><a href={`tel:${CONTACTS.bangui.tel?.replace(/\s/g, '')}`} class="tnum">{CONTACTS.bangui.tel}</a></li>
+            <li><Icon name="clock" /><span>{CONTACTS.bangui.horaires}</span></li>
+          </ul>
+          <div class="socials">
+            {RESEAUX.bangui.map((r) => <a href={r.url} target="_blank" rel="noopener" class="btn btn-ghost btn-sm"><Icon name={r.icon} size={16} /> {r.label}</a>)}
+          </div>
+          <a href="/rendez-vous" class="btn btn-primary" style="margin-top:16px">Prendre rendez-vous</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- BIMBO -->
+  <div class="only-bimbo">
+    <section class="mesh page-head">
+      <div class="container">
+        <p class="eyebrow">Commune de Bimbo</p>
+        <h1 class="display-xl">La Mairie de Bimbo</h1>
+        <p class="body-lg">Commune voisine de Bangui, rattachée à la préfecture de Bangui depuis 2020. Environ 350 000 habitants (ICASEES, 2021).</p>
+      </div>
+    </section>
+    <section class="section" style="padding-top:8px">
+      <div class="container two">
+        <div class="card card-float">
+          <p class="eyebrow">Le Maire</p>
+          <div style="margin-top:14px"><EluCard elu={m.maire} size="lg" /></div>
+          <p class="mute" style="margin-top:16px">{m.maire.bio}</p>
+        </div>
+        <div>
+          <p class="eyebrow">Histoire</p>
+          <h2 class="display-lg">Ils ont dirigé la commune</h2>
+          <ol class="histo">
+            <li class="now"><b>{m.maire.nom}</b><span>Maire · 2026 –</span></li>
+            {m.historique.map((h) => <li><b>{h.nom}</b><span>{h.fonction} · {h.depuis}</span></li>)}
+          </ol>
+          <ul class="contact">
+            <li><Icon name="pin" /><span>{CONTACTS.bimbo.adresse}</span></li>
+            <li><Icon name="clock" /><span>{CONTACTS.bimbo.horaires}</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="container">
+    <p class="disclaimer caption"><Icon name="info" size={16} /> Informations issues de sources publiques (presse, ACAP, Radio Ndeke Luka) au 2 décembre 2026, à valider par les services de la Mairie avant mise en production.</p>
+  </section>
+</Layout>
+
+<style>
+  .hero {
+    position: relative;
+    min-height: 340px;
+    display: flex;
+    align-items: flex-end;
+    color: #fff;
+    overflow: hidden;
+  }
+  @media (min-width: 768px) {
+    .hero {
+      min-height: 440px;
+    }
+  }
+  .hero-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .hero-shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(28, 30, 84, 0.1) 0%, rgba(28, 30, 84, 0.85) 100%);
+  }
+  .hero-txt {
+    position: relative;
+    padding-bottom: 32px;
+  }
+  .hero-txt h1 {
+    color: #fff;
+  }
+  .hero-txt .body-lg {
+    color: rgba(255, 255, 255, 0.85);
+    max-width: 600px;
+    margin: 10px 0 0;
+  }
+  .maire {
+    display: grid;
+    gap: 28px;
+    align-items: center;
+  }
+  @media (min-width: 900px) {
+    .maire {
+      grid-template-columns: 1fr 1.1fr;
+      gap: 56px;
+    }
+  }
+  .maire-photo img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: 58% 20%;
+    border-radius: var(--r-xl);
+    box-shadow: var(--shadow-3);
+  }
+  .maire h2 {
+    margin-top: 6px;
+  }
+  .maire .caption {
+    margin: 6px 0 0;
+  }
+  .maire .body-lg {
+    margin: 14px 0 0;
+  }
+  .prio {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .prio li {
+    padding: 6px 12px;
+    border-radius: var(--r-pill);
+    background: var(--canvas-soft);
+    border: 1px solid var(--hairline);
+    font-size: 13.5px;
+  }
+  .prio li.hl {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+  }
+  .src {
+    display: inline-block;
+    margin-top: 14px;
+  }
+  .sg {
+    margin-top: 16px;
+    max-width: 420px;
+  }
+  .install {
+    margin: 24px 0 0;
+  }
+  .install img {
+    width: 100%;
+    border-radius: var(--r-lg);
+  }
+  .install figcaption {
+    margin-top: 8px;
+  }
+  .arr {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 640px) {
+    .arr {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  @media (min-width: 960px) {
+    .arr {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  .arr-i {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+  }
+  .arr-n {
+    flex-shrink: 0;
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    background: var(--brand-dark);
+    color: #fff;
+    font-size: 15px;
+  }
+  .arr-txt {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .arr-txt b {
+    font-weight: 450;
+  }
+  .dirs {
+    grid-template-columns: 1fr 1fr;
+  }
+  @media (min-width: 960px) {
+    .dirs {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+  .dir {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .dir b {
+    font-weight: 450;
+  }
+  .two {
+    display: grid;
+    gap: 40px;
+  }
+  @media (min-width: 900px) {
+    .two {
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+    }
+  }
+  .histo {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0;
+  }
+  .histo li {
+    position: relative;
+    padding: 0 0 16px 24px;
+    display: flex;
+    flex-direction: column;
+  }
+  .histo li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 6px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--hairline-input);
+  }
+  .histo li:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 4.5px;
+    top: 18px;
+    bottom: 0;
+    width: 1px;
+    background: var(--hairline);
+  }
+  .histo li.now::before {
+    background: var(--primary);
+    box-shadow: 0 0 0 4px var(--primary-tint);
+  }
+  .histo b {
+    font-weight: 450;
+  }
+  .histo span {
+    font-size: 13.5px;
+    color: var(--ink-mute);
+  }
+  .contact {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0;
+    display: grid;
+    gap: 12px;
+  }
+  .contact li {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .contact :global(.ico) {
+    color: var(--primary);
+  }
+  .socials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+  }
+  .disclaimer {
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+    margin: 0 0 40px;
+    padding: 12px 14px;
+    background: var(--canvas-soft);
+    border-radius: var(--r-md);
+  }
+</style>

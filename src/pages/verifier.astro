@@ -1,0 +1,16 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Verifier from '../components/Verifier.svelte';
+---
+
+<Layout title="Vérifier un document">
+  <section class="mesh page-head">
+    <div class="container narrow">
+      <p class="eyebrow">Lutte contre la fraude</p>
+      <h1 class="display-xl">Vérifier l’authenticité d’un document</h1>
+      <p class="body-lg">Banques, employeurs, écoles, ambassades : scannez le QR code ou saisissez le code d’un acte délivré par la mairie pour vérifier qu’il est authentique.</p>
+    </div>
+  </section>
+  <section class="container narrow" style="padding-bottom:56px"><Verifier client:load /></section>
+</Layout>
+<style>.narrow { max-width: 720px; }</style>

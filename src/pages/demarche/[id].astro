@@ -1,0 +1,26 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import DemandeWizard from '../../components/DemandeWizard.svelte';
+import { SERVICES, CATEGORIES, champsPour, montant, montantEstIndicatif, type Service } from '../../data/services';
+
+export function getStaticPaths() {
+  return SERVICES.filter((s) => s.en_ligne === 'disponible').map((s) => ({ params: { id: s.id }, props: { s } }));
+}
+const { s } = Astro.props as { s: Service };
+const svc = { id: s.id, titre: s.titre, categorie: s.categorie, pieces: s.pieces, montant: montant(s), indicatif: montantEstIndicatif(s), delai: s.delai, service: s.service };
+---
+
+<Layout title={`Demande — ${s.titre}`} hideFooter>
+  <section class="container head">
+    <nav class="breadcrumb"><a href="/services">Démarches</a><span>/</span><a href={`/services/${s.id}`}>{CATEGORIES[s.categorie].label}</a></nav>
+    <h1 class="display-lg">{s.titre}</h1>
+  </section>
+  <section class="container wrap">
+    <DemandeWizard client:load service={svc} champs={champsPour(s)} />
+  </section>
+</Layout>
+
+<style>
+  .head { padding-top: 24px; padding-bottom: 16px; max-width: 760px; }
+  .wrap { max-width: 760px; padding-bottom: 48px; }
+</style>

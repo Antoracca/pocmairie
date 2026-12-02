@@ -1,0 +1,17 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Icon from '../components/Icon.astro';
+---
+
+<Layout title="Hors connexion">
+  <section class="container off">
+    <span class="icon-box"><Icon name="wifiOff" /></span>
+    <h1 class="display-lg">Pas de réseau pour le moment</h1>
+    <p class="mute">Cette page n’a pas encore été enregistrée sur votre téléphone. Vos brouillons sont conservés : reprenez dès que le réseau revient.</p>
+    <a href="/" class="btn btn-primary">Retour à l’accueil</a>
+  </section>
+</Layout>
+<style>
+  .off { max-width: 520px; text-align: center; padding: 64px 16px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+  .off p { margin: 0; }
+</style>

@@ -1,0 +1,92 @@
+---
+import type { Elu } from '../data/elus';
+interface Props { elu: Elu; size?: 'lg' | 'md'; dark?: boolean }
+const { elu, size = 'md', dark = false } = Astro.props;
+const initiales = (elu.nom ?? elu.fonction)
+  .replace(/^(M\.|Mme|Mr|Dr)\s+/i, '')
+  .split(/\s+/)
+  .filter(Boolean)
+  .slice(0, 2)
+  .map((p) => p[0])
+  .join('')
+  .toUpperCase();
+---
+<div class:list={['elu', size, { dark }]}>
+  {
+    elu.photo ? (
+      <img src={elu.photo} alt={elu.nom ?? elu.fonction} loading="lazy" decoding="async" />
+    ) : (
+      <span class="ph" aria-hidden="true">{initiales}</span>
+    )
+  }
+  <div>
+    <p class="nom">{elu.nom ?? 'À compléter'}</p>
+    <p class="fn">{elu.fonction}</p>
+    {elu.depuis && <p class="since">Depuis {elu.depuis}</p>}
+    {elu.verifie === false && <span class="pill pill-soon">À confirmer</span>}
+  </div>
+</div>
+
+<style>
+  .elu {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .elu img,
+  .ph {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top;
+    flex-shrink: 0;
+    background: var(--canvas-soft);
+  }
+  .ph {
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, var(--primary-subdued), var(--canvas-cream));
+    color: var(--brand-dark);
+    font-weight: 500;
+    font-size: 17px;
+    letter-spacing: 0.5px;
+  }
+  .lg img,
+  .lg .ph {
+    width: 96px;
+    height: 96px;
+    font-size: 26px;
+  }
+  .nom {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 450;
+    letter-spacing: -0.2px;
+    color: var(--ink);
+  }
+  .lg .nom {
+    font-size: 20px;
+    font-weight: 400;
+  }
+  .fn {
+    margin: 2px 0 0;
+    font-size: 13.5px;
+    color: var(--ink-mute);
+  }
+  .since {
+    margin: 2px 0 0;
+    font-size: 12.5px;
+    color: var(--ink-mute);
+  }
+  .elu .pill {
+    margin-top: 6px;
+  }
+  .dark .nom {
+    color: #fff;
+  }
+  .dark .fn,
+  .dark .since {
+    color: rgba(255, 255, 255, 0.7);
+  }
+</style>

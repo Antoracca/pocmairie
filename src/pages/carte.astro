@@ -1,0 +1,10 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Carte from '../components/Carte.svelte';
+import { ARRONDISSEMENTS_BANGUI } from '../data/elus';
+---
+
+<Layout title="Carte des arrondissements et quartiers" hideFooter>
+  <h1 class="sr-only">Carte des arrondissements et quartiers de Bangui et Bimbo</h1>
+  <Carte client:load maires={ARRONDISSEMENTS_BANGUI} />
+</Layout>

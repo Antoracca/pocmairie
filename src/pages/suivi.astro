@@ -1,0 +1,21 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Suivi from '../components/Suivi.svelte';
+---
+
+<Layout title="Suivre un dossier">
+  <section class="mesh page-head">
+    <div class="container narrow">
+      <p class="eyebrow">Suivi en temps réel</p>
+      <h1 class="display-xl">Où en est mon dossier&nbsp;?</h1>
+      <p class="body-lg">Entrez votre numéro de dossier pour connaître son avancement, sans compte et sans vous déplacer.</p>
+    </div>
+  </section>
+  <section class="container narrow" style="padding-bottom:56px">
+    <Suivi client:load />
+  </section>
+</Layout>
+
+<style>
+  .narrow { max-width: 720px; }
+</style>

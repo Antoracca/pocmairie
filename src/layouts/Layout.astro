@@ -1,0 +1,105 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import BottomNav from '../components/BottomNav.astro';
+import Footer from '../components/Footer.astro';
+import Splash from '../components/Splash.astro';
+import Toasts from '../components/Toasts.svelte';
+import { SITE } from '../lib/site';
+
+interface Props {
+  title?: string;
+  description?: string;
+  hideFooter?: boolean;
+  bare?: boolean;
+}
+const { title, description = SITE.description, hideFooter = false, bare = false } = Astro.props;
+const fullTitle = title ? `${title} · ${SITE.nom}` : `${SITE.nom} — ${SITE.baseline}`;
+---
+
+<!doctype html>
+<html lang="fr" data-commune="bangui">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#1c1e54" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Mairie Connect" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="/images/logo-bangui.png" />
+    <link rel="apple-touch-icon" href="/images/icon-192.png" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content="/images/logo-bangui.png" />
+    <script is:inline>
+      // Avant le rendu : commune active + écran d'accueil une seule fois par session
+      (function () {
+        var d = document.documentElement;
+        try {
+          var c = JSON.parse(localStorage.getItem('mb:commune') || '"bangui"');
+          d.setAttribute('data-commune', c === 'bimbo' ? 'bimbo' : 'bangui');
+          if (sessionStorage.getItem('mb:splash')) d.classList.add('no-splash');
+          if (localStorage.getItem('mb:session') && localStorage.getItem('mb:session') !== 'null') d.classList.add('is-auth');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <Splash />
+    <a class="skip" href="#main">Aller au contenu</a>
+    <div class="offline-bar" id="offline-bar" role="status" hidden>
+      <span>Mode hors connexion — vos démarches seront envoyées dès le retour du réseau.</span>
+    </div>
+    {!bare && <Header />}
+    <main id="main">
+      <slot />
+    </main>
+    {!bare && !hideFooter && <Footer />}
+    {!bare && <BottomNav />}
+    <Toasts client:idle />
+
+    <script>
+      // Bandeau hors-ligne + service worker (fonctionnement sans réseau)
+      const bar = document.getElementById('offline-bar');
+      const sync = () => bar && (bar.hidden = navigator.onLine);
+      addEventListener('online', sync);
+      addEventListener('offline', sync);
+      sync();
+      if ('serviceWorker' in navigator && location.hostname !== 'localhost') {
+        addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+      }
+    </script>
+  </body>
+</html>
+
+<style>
+  .skip {
+    position: absolute;
+    left: -9999px;
+    top: 8px;
+    z-index: 999;
+    background: var(--ink);
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 6px;
+  }
+  .skip:focus {
+    left: 8px;
+  }
+  main {
+    min-height: 60vh;
+  }
+  .offline-bar {
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    background: var(--warning-bg);
+    color: var(--warning);
+    font-size: 13px;
+    text-align: center;
+    padding: 8px 16px;
+    border-bottom: 1px solid #f1dcb4;
+  }
+</style>

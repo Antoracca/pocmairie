@@ -1,0 +1,295 @@
+---
+import Icon from './Icon.astro';
+import { NAV_DESKTOP } from '../lib/site';
+const path = Astro.url.pathname;
+const isActive = (href: string) => path === href || path.startsWith(href + '/');
+---
+
+<header class="hdr">
+  <div class="flag-strip"><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="container hdr-in">
+    <div class="brand">
+      <a href="/" aria-label="Accueil Mairie Connect"><img src="/images/logo-bangui.png" width="38" height="38" alt="Logo Ville de Bangui" /></a>
+      <span class="brand-txt">
+        <a href="/" class="brand-name">Mairie Connect</a>
+        <button class="commune-btn" id="commune-btn" type="button" aria-haspopup="true" aria-expanded="false">
+          <span class="only-bangui">Ville de Bangui</span><span class="only-bimbo">Commune de Bimbo</span>
+          <Icon name="chevronDown" size={14} />
+        </button>
+      </span>
+    </div>
+
+    <nav class="dnav" aria-label="Navigation principale">
+      {NAV_DESKTOP.map((l) => <a href={l.href} class:list={{ active: isActive(l.href) }}>{l.label}</a>)}
+    </nav>
+
+    <div class="actions">
+      <a href="/mon-espace/notifications" class="icon-btn auth-only" aria-label="Notifications">
+        <Icon name="bell" size={21} />
+        <span class="badge" id="notif-badge" hidden></span>
+      </a>
+      <a href="/mon-espace" class="avatar auth-only" id="hdr-avatar" aria-label="Mon espace">··</a>
+      <a href="/connexion" class="btn btn-ghost btn-sm guest-only hide-xs">Se connecter</a>
+      <a href="/inscription" class="btn btn-primary btn-sm guest-only">Créer un compte</a>
+    </div>
+  </div>
+
+  <div class="commune-pop" id="commune-pop" hidden>
+    <p class="caption">Choisir votre commune</p>
+    <button type="button" data-commune-set="bangui">
+      <img src="/images/logo-bangui.png" width="32" height="32" alt="" />
+      <span><strong>Bangui</strong><small>9 arrondissements · Capitale</small></span>
+      <span class="tick only-bangui"><Icon name="check" size={18} /></span>
+    </button>
+    <button type="button" data-commune-set="bimbo">
+      <span><strong>Bimbo</strong><small>Préfecture de Bangui · Commune voisine</small></span>
+      <span class="tick only-bimbo"><Icon name="check" size={18} /></span>
+    </button>
+  </div>
+</header>
+
+<script>
+  import { currentUser, listNotifs, setCommune, ensureSeed } from '../lib/store';
+
+  function refresh() {
+    ensureSeed();
+    const u = currentUser();
+    document.documentElement.classList.toggle('is-auth', !!u);
+    const av = document.getElementById('hdr-avatar');
+    if (u && av) av.textContent = (u.prenom[0] + u.nom[0]).toUpperCase();
+    const badge = document.getElementById('notif-badge');
+    if (u && badge) {
+      const n = listNotifs(u.id).filter((x) => !x.lu).length;
+      badge.hidden = n === 0;
+      badge.textContent = String(n);
+    }
+  }
+  refresh();
+  addEventListener('mb:change', refresh);
+
+  const btn = document.getElementById('commune-btn')!;
+  const pop = document.getElementById('commune-pop')!;
+  btn.addEventListener('click', (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    pop.hidden = !pop.hidden;
+    btn.setAttribute('aria-expanded', String(!pop.hidden));
+  });
+  document.addEventListener('click', (e) => {
+    if (!pop.hidden && !pop.contains(e.target as Node)) pop.hidden = true;
+  });
+  pop.querySelectorAll<HTMLButtonElement>('[data-commune-set]').forEach((b) =>
+    b.addEventListener('click', () => {
+      const c = b.dataset.communeSet as 'bangui' | 'bimbo';
+      setCommune(c);
+      document.documentElement.setAttribute('data-commune', c);
+      pop.hidden = true;
+    }),
+  );
+</script>
+
+<style>
+  .hdr {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(255, 255, 255, 0.86);
+    backdrop-filter: saturate(1.6) blur(14px);
+    -webkit-backdrop-filter: saturate(1.6) blur(14px);
+    border-bottom: 1px solid rgba(227, 232, 238, 0.8);
+  }
+  .hdr-in {
+    height: var(--header-h);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--ink);
+    min-width: 0;
+  }
+  .brand img {
+    border-radius: 8px;
+  }
+  .brand-txt {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+    min-width: 0;
+  }
+  .brand a {
+    color: var(--ink);
+    display: block;
+  }
+  .brand-name {
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: -0.3px;
+  }
+  .commune-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    padding: 2px 0;
+    border: 0;
+    background: none;
+    font-size: 12.5px;
+    color: var(--ink-mute);
+    cursor: pointer;
+  }
+  .commune-btn:hover {
+    color: var(--primary);
+  }
+  .dnav {
+    display: none;
+    gap: 4px;
+    margin-left: 12px;
+  }
+  .dnav a {
+    padding: 8px 12px;
+    border-radius: var(--r-pill);
+    color: var(--ink-2);
+    font-size: 14.5px;
+  }
+  .dnav a:hover,
+  .dnav a.active {
+    background: var(--canvas-soft);
+    color: var(--ink);
+  }
+  .actions {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .icon-btn {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: var(--ink-2);
+  }
+  .icon-btn:hover {
+    background: var(--canvas-soft);
+  }
+  .badge {
+    position: absolute;
+    top: 5px;
+    right: 4px;
+    min-width: 17px;
+    height: 17px;
+    padding: 0 4px;
+    border-radius: 9px;
+    background: var(--ruby);
+    color: #fff;
+    font-size: 10.5px;
+    font-weight: 600;
+    display: grid;
+    place-items: center;
+    border: 2px solid #fff;
+  }
+  .badge[hidden] {
+    display: none;
+  }
+  .avatar {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary), var(--ruby));
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .avatar:hover {
+    color: #fff;
+  }
+  .hide-xs {
+    display: none;
+  }
+  @media (min-width: 480px) {
+    .hide-xs {
+      display: inline-flex;
+    }
+  }
+  @media (min-width: 960px) {
+    .dnav {
+      display: flex;
+    }
+  }
+  @media (max-width: 380px) {
+    .actions .btn-primary {
+      padding: 8px 12px;
+      font-size: 13px;
+    }
+    .brand-name {
+      font-size: 15px;
+    }
+  }
+  .commune-pop {
+    position: absolute;
+    top: calc(var(--header-h) + 4px);
+    left: 12px;
+    width: min(340px, calc(100vw - 24px));
+    background: #fff;
+    border: 1px solid var(--hairline);
+    border-radius: var(--r-lg);
+    box-shadow: var(--shadow-3);
+    padding: 12px;
+    animation: fadeUp 0.2s ease both;
+  }
+  @media (min-width: 768px) {
+    .commune-pop {
+      left: max(24px, calc((100vw - var(--container)) / 2 + 24px));
+    }
+  }
+  .commune-pop .caption {
+    margin: 4px 6px 8px;
+  }
+  .commune-pop button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    border: 0;
+    border-radius: var(--r-md);
+    background: none;
+    cursor: pointer;
+    text-align: left;
+  }
+  .commune-pop button:hover {
+    background: var(--canvas-soft);
+  }
+  .commune-pop button img {
+    border-radius: 6px;
+  }
+  .commune-pop strong {
+    display: block;
+    font-weight: 500;
+  }
+  .commune-pop small {
+    color: var(--ink-mute);
+    font-size: 12.5px;
+  }
+  .commune-pop .tick {
+    margin-left: auto;
+    color: var(--primary);
+  }
+  .bimbo-mark {
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, var(--rca-green), var(--rca-blue));
+    color: #fff;
+    font-weight: 600;
+  }
+</style>

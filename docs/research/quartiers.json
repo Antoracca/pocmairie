@@ -1,0 +1,2682 @@
+{
+ "_meta": {
+  "genere": "2026-12-02",
+  "systeme": "WGS84 (EPSG:4326), [lat, lon]",
+  "avertissement": "Données de travail pour POC ; voir docs/research/geographie.md pour sources et incertitudes."
+ },
+ "bangui": {
+  "centre": [
+   4.36351,
+   18.58359
+  ],
+  "population_2021": 812407,
+  "population_2003": 622771,
+  "superficie_km2": 67,
+  "nb_quartiers_officiel": 205,
+  "arrondissements": [
+   {
+    "numero": 1,
+    "nom": "1er arrondissement",
+    "centre": [
+     4.37416,
+     18.57362
+    ],
+    "chef_lieu": null,
+    "population": 7741,
+    "population_annee": 2021,
+    "population_source": "ICASEES estimation 2021 (via Wikipedia FR / citypopulation.de)",
+    "population_recensement_2003": 13992,
+    "superficie_km2": 8.08,
+    "superficie_km2_polygone": 8.12,
+    "nb_quartiers_officiel": 15,
+    "mairie": null,
+    "quartiers": [
+     {
+      "nom": "14 Villas",
+      "lat": 4.38054,
+      "lon": 18.56179,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711101",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "17 Villas",
+      "lat": 4.38249,
+      "lon": 18.56459,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711102",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "200 Villas",
+      "lat": 4.38762,
+      "lon": 18.56057,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711103",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "36 Villas",
+      "lat": 4.39421,
+      "lon": 18.55721,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711104",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "9 Villas",
+      "lat": 4.38224,
+      "lon": 18.56111,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711105",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Centre Ville",
+      "lat": 4.36558,
+      "lon": 18.58193,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711106",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Cité ASECNA",
+      "lat": 4.38776,
+      "lon": 18.5655,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711107",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Cité Batignolle",
+      "lat": 4.39241,
+      "lon": 18.56466,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711108",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Cité Christophe",
+      "lat": 4.3692,
+      "lon": 18.57077,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711109",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Cité des Evolués",
+      "lat": 4.36938,
+      "lon": 18.57404,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711110",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Cité La Tour",
+      "lat": 4.36568,
+      "lon": 18.57223,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711111",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Cité Universitaire",
+      "lat": 4.37588,
+      "lon": 18.56439,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711112",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Cité Veret",
+      "lat": 4.36575,
+      "lon": 18.5757,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711113",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "La Petite Coline",
+      "lat": 4.38321,
+      "lon": 18.56905,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711114",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Sica-Assana",
+      "lat": 4.37723,
+      "lon": 18.56771,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711115",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Sica I",
+      "lat": 4.37212,
+      "lon": 18.57042,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711116",
+      "precision": "centroide-polygone"
+     }
+    ]
+   },
+   {
+    "numero": 2,
+    "nom": "2e arrondissement",
+    "centre": [
+     4.35693,
+     18.55949
+    ],
+    "chef_lieu": null,
+    "population": 66267,
+    "population_annee": 2021,
+    "population_source": "ICASEES estimation 2021 (via Wikipedia FR / citypopulation.de)",
+    "population_recensement_2003": 67727,
+    "superficie_km2": 5.48,
+    "superficie_km2_polygone": 7.74,
+    "nb_quartiers_officiel": 26,
+    "mairie": null,
+    "quartiers": [
+     {
+      "nom": "Bacongo",
+      "lat": 4.36495,
+      "lon": 18.5562,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711201",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Batambo",
+      "lat": 4.36396,
+      "lon": 18.55967,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711202",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Bordeau I",
+      "lat": 4.36225,
+      "lon": 18.56195,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711203",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Bordeau II",
+      "lat": 4.36558,
+      "lon": 18.56255,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711204",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Bruxelles",
+      "lat": 4.35486,
+      "lon": 18.55564,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711205",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Iles des Singes",
+      "lat": 4.34629,
+      "lon": 18.56281,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711206",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Kangba I",
+      "lat": 4.36643,
+      "lon": 18.56687,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711207",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Kingoma",
+      "lat": 4.36096,
+      "lon": 18.55928,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711208",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Lakouanga 0",
+      "lat": 4.35915,
+      "lon": 18.5713,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711209",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Lakouanga I",
+      "lat": 4.36299,
+      "lon": 18.57186,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711210",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Lakouanga II",
+      "lat": 4.35953,
+      "lon": 18.56783,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711211",
+      "precision": "centroide-polygone",
+      "note": "plusieurs polygones portant ce nom dans la source ; centroïde pondéré"
+     },
+     {
+      "nom": "Lakouanga IV",
+      "lat": 4.36378,
+      "lon": 18.567,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711213",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Lakouanga Sénégalais",
+      "lat": 4.3634,
+      "lon": 18.56933,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711212",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Lakouanga V",
+      "lat": 4.36043,
+      "lon": 18.56434,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711214",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Lakouanga VI",
+      "lat": 4.36641,
+      "lon": 18.5648,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711215",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Paris Congo",
+      "lat": 4.35607,
+      "lon": 18.56149,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711217",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Sapéké II",
+      "lat": 4.35694,
+      "lon": 18.55196,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711218",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Sica II",
+      "lat": 4.37033,
+      "lon": 18.55915,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711219",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Sica III",
+      "lat": 4.37157,
+      "lon": 18.5544,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711220",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Sica Saidou",
+      "lat": 4.36891,
+      "lon": 18.56647,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711221",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Yapele I",
+      "lat": 4.36022,
+      "lon": 18.55588,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711222",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Yapele II",
+      "lat": 4.36262,
+      "lon": 18.55572,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711223",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Yapele III",
+      "lat": 4.36033,
+      "lon": 18.55235,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711224",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Yapele IV",
+      "lat": 4.36459,
+      "lon": 18.55274,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711225",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Zebe",
+      "lat": 4.35906,
+      "lon": 18.56117,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711226",
+      "precision": "centroide-polygone"
+     }
+    ]
+   },
+   {
+    "numero": 3,
+    "nom": "3e arrondissement",
+    "centre": [
+     4.37346,
+     18.53864
+    ],
+    "chef_lieu": null,
+    "population": 79749,
+    "population_annee": 2021,
+    "population_source": "ICASEES estimation 2021 (via Wikipedia FR / citypopulation.de)",
+    "population_recensement_2003": 100157,
+    "superficie_km2": 5.1,
+    "superficie_km2_polygone": 5.29,
+    "nb_quartiers_officiel": 29,
+    "mairie": [
+     4.3744,
+     18.53802
+    ],
+    "quartiers": [
+     {
+      "nom": "Bangasara I",
+      "lat": 4.37783,
+      "lon": 18.54458,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711302",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Banga Sara II",
+      "lat": 4.37937,
+      "lon": 18.54491,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711301",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Boulata",
+      "lat": 4.37437,
+      "lon": 18.52891,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711303",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Camerounais DLA",
+      "lat": 4.38094,
+      "lon": 18.54,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711304",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Camerounais Nord",
+      "lat": 4.38336,
+      "lon": 18.53747,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711305",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Camerounais Yde",
+      "lat": 4.38239,
+      "lon": 18.53834,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711306",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Castors I",
+      "lat": 4.36988,
+      "lon": 18.54922,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711307",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Castors II",
+      "lat": 4.37302,
+      "lon": 18.54988,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711308",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Castors III",
+      "lat": 4.37598,
+      "lon": 18.55019,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711309",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Fatima",
+      "lat": 4.36272,
+      "lon": 18.53396,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711310",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Fatima II Magalé",
+      "lat": 4.36473,
+      "lon": 18.53326,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711311",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Fondo (Kalongo III)",
+      "lat": 4.38515,
+      "lon": 18.53192,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711312",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Foulbé",
+      "lat": 4.37482,
+      "lon": 18.53409,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711313",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Gbatoum",
+      "lat": 4.36521,
+      "lon": 18.52928,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711314",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Gbaya- Km5",
+      "lat": 4.38074,
+      "lon": 18.53818,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711315",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Gbaya-Ndombia I",
+      "lat": 4.37319,
+      "lon": 18.53378,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711316",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Gbaya-Ndombia II",
+      "lat": 4.36991,
+      "lon": 18.53877,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711317",
+      "precision": "centroide-polygone",
+      "note": "plusieurs polygones portant ce nom dans la source ; centroïde pondéré"
+     },
+     {
+      "nom": "Isongo",
+      "lat": 4.37043,
+      "lon": 18.5429,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711318",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Kangala",
+      "lat": 4.36624,
+      "lon": 18.54897,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711319",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Kokoro I",
+      "lat": 4.36729,
+      "lon": 18.53283,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711320",
+      "precision": "centroide-polygone",
+      "alias": "Kokolo I (Kina)",
+      "note": "appelé « Kokolo I (Kina) » sur la carte AGORA/REACH 2019"
+     },
+     {
+      "nom": "Kokoro II",
+      "lat": 4.36796,
+      "lon": 18.5365,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711321",
+      "precision": "centroide-polygone",
+      "alias": "Kokolo II",
+      "note": "appelé « Kokolo II » sur la carte AGORA/REACH 2019"
+     },
+     {
+      "nom": "Kokoro III",
+      "lat": 4.36744,
+      "lon": 18.54061,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711304",
+      "precision": "centroide-polygone",
+      "note": "pcode CF711304 dupliqué avec Camerounais DLA dans la source ; appelé « Kokolo III » sur la carte AGORA/REACH 2019",
+      "alias": "Kokolo III"
+     },
+     {
+      "nom": "Kokoro IV",
+      "lat": 4.37009,
+      "lon": 18.53138,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711322",
+      "precision": "centroide-polygone",
+      "alias": "Kokolo IV (Makambo)",
+      "note": "appelé « Kokolo IV (Makambo) » sur la carte AGORA/REACH 2019"
+     },
+     {
+      "nom": "Kokoro V",
+      "lat": 4.37004,
+      "lon": 18.52776,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711323",
+      "precision": "centroide-polygone",
+      "alias": "Kokolo V (Doloko)",
+      "note": "appelé « Kokolo V (Doloko) » sur la carte AGORA/REACH 2019"
+     },
+     {
+      "nom": "Ouham-Guida",
+      "lat": 4.37741,
+      "lon": 18.53434,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711324",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Poto Poto Souma",
+      "lat": 4.38039,
+      "lon": 18.54208,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711325",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Ramandji",
+      "lat": 4.38009,
+      "lon": 18.53384,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711326",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Sanga Bibalé",
+      "lat": 4.37327,
+      "lon": 18.54148,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711327",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Sarah-Dah",
+      "lat": 4.37698,
+      "lon": 18.54685,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711329",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Sara-Kaba",
+      "lat": 4.37631,
+      "lon": 18.54431,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711328",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Sénégalais",
+      "lat": 4.37792,
+      "lon": 18.53989,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711330",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Yakité",
+      "lat": 4.37368,
+      "lon": 18.54578,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711331",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Yaloua",
+      "lat": 4.37539,
+      "lon": 18.54075,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711332",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Yambassa",
+      "lat": 4.38191,
+      "lon": 18.53345,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711333",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Cité Boeing",
+      "lat": 4.37272,
+      "lon": 18.52754,
+      "source": "reach-agora-2019",
+      "precision": "etiquette-carte-georef (~100 m)",
+      "note": "nom relevé sur la carte AGORA/REACH 2019 ; absent de la base 2015 (possible renommage/subdivision)"
+     },
+     {
+      "nom": "Sambo",
+      "lat": 4.3756,
+      "lon": 18.54063,
+      "source": "reach-agora-2019",
+      "precision": "etiquette-carte-georef (~100 m)",
+      "note": "nom relevé sur la carte AGORA/REACH 2019 ; absent de la base 2015 (possible renommage/subdivision)"
+     },
+     {
+      "nom": "Yaloa II",
+      "lat": 4.37455,
+      "lon": 18.54261,
+      "source": "reach-agora-2019",
+      "precision": "etiquette-carte-georef (~100 m)",
+      "note": "nom relevé sur la carte AGORA/REACH 2019 ; absent de la base 2015 (possible renommage/subdivision)"
+     },
+     {
+      "nom": "Bea Rex",
+      "lat": 4.36779,
+      "lon": 18.54283,
+      "source": "reach-agora-2019",
+      "precision": "etiquette-carte-georef (~100 m)",
+      "note": "nom relevé sur la carte AGORA/REACH 2019 ; absent de la base 2015 (possible renommage/subdivision)"
+     },
+     {
+      "nom": "PK5 (Kilomètre 5)",
+      "lat": 4.36951,
+      "lon": 18.53895,
+      "source": "osm",
+      "precision": "approx",
+      "note": "lieu-dit / secteur commercial (OSM place=neighbourhood), recouvre plusieurs quartiers du 3e"
+     }
+    ]
+   },
+   {
+    "numero": 4,
+    "nom": "4e arrondissement",
+    "centre": [
+     4.40878,
+     18.56504
+    ],
+    "chef_lieu": null,
+    "population": 162422,
+    "population_annee": 2021,
+    "population_source": "ICASEES estimation 2021 (via Wikipedia FR / citypopulation.de)",
+    "population_recensement_2003": 95460,
+    "superficie_km2": 11.1,
+    "superficie_km2_polygone": 12.38,
+    "nb_quartiers_officiel": 30,
+    "mairie": null,
+    "quartiers": [
+     {
+      "nom": "Cité Jean XXIII I",
+      "lat": 4.41677,
+      "lon": 18.56497,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711401",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Cité Jean XXIII II",
+      "lat": 4.4196,
+      "lon": 18.56171,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711402",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Cité Jean XXIII III",
+      "lat": 4.42146,
+      "lon": 18.55936,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711403",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Dédengué I",
+      "lat": 4.40631,
+      "lon": 18.56125,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711404",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Dédengué II",
+      "lat": 4.4024,
+      "lon": 18.56106,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711405",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Dédengué III",
+      "lat": 4.40287,
+      "lon": 18.55701,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711406",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Dédengué IV",
+      "lat": 4.40847,
+      "lon": 18.55353,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711407",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Dédengué V",
+      "lat": 4.40362,
+      "lon": 18.55005,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711408",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Déguendé VI",
+      "lat": 4.40067,
+      "lon": 18.55373,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711409",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Gombongo I",
+      "lat": 4.42682,
+      "lon": 18.55175,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711410",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Gombongo IV",
+      "lat": 4.41435,
+      "lon": 18.55424,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711411",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Gombongo V",
+      "lat": 4.42009,
+      "lon": 18.55043,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711412",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Gombongo VI",
+      "lat": 4.42402,
+      "lon": 18.55559,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711413",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Gombongo VII",
+      "lat": 4.41262,
+      "lon": 18.55736,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711414",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Gombongo Wananga",
+      "lat": 4.41714,
+      "lon": 18.55337,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711415",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Kagamangoulou",
+      "lat": 4.4295,
+      "lon": 18.54845,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711416",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Kaimba",
+      "lat": 4.40971,
+      "lon": 18.5673,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711417",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Lando I",
+      "lat": 4.40354,
+      "lon": 18.56913,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711418",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Lando II",
+      "lat": 4.40467,
+      "lon": 18.57886,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711419",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Lipia I",
+      "lat": 4.39801,
+      "lon": 18.559,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711420",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Lipia IV",
+      "lat": 4.41064,
+      "lon": 18.54988,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711421",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Ngoumboutou",
+      "lat": 4.41141,
+      "lon": 18.57267,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711422",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Nguito III",
+      "lat": 4.40797,
+      "lon": 18.57141,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711423",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Nguitto",
+      "lat": 4.41253,
+      "lon": 18.56671,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711424",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Ouham I",
+      "lat": 4.41115,
+      "lon": 18.56093,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711425",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Ouham Pende",
+      "lat": 4.40822,
+      "lon": 18.56496,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711426",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Sangba",
+      "lat": 4.40401,
+      "lon": 18.54682,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711427",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Votongbo I",
+      "lat": 4.39904,
+      "lon": 18.56596,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711428",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Votongbo II",
+      "lat": 4.3964,
+      "lon": 18.57904,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711429",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Boy-Rabé",
+      "lat": 4.40325,
+      "lon": 18.57367,
+      "source": "osm-poi",
+      "precision": "approx",
+      "note": "approx: Monastère de Boy-Rabé (OSM) ; Boy-Rabé désigne un secteur couvrant plusieurs quartiers administratifs du 4e"
+     },
+     {
+      "nom": "Fouh",
+      "lat": null,
+      "lon": null,
+      "source": "presse",
+      "precision": "inconnue",
+      "note": "quartier/secteur du 4e cité dans la presse, non localisé"
+     },
+     {
+      "nom": "Gobongo",
+      "lat": 4.41463,
+      "lon": 18.55378,
+      "source": "osm-poi",
+      "precision": "approx",
+      "note": "approx: école « Gobongo » (OSM) ; graphie usuelle de « Gombongo »"
+     }
+    ]
+   },
+   {
+    "numero": 5,
+    "nom": "5e arrondissement",
+    "centre": [
+     4.38961,
+     18.54533
+    ],
+    "chef_lieu": null,
+    "population": 154000,
+    "population_annee": 2021,
+    "population_source": "ICASEES estimation 2021 (via Wikipedia FR / citypopulation.de)",
+    "population_recensement_2003": 133363,
+    "superficie_km2": 6.4,
+    "superficie_km2_polygone": 6.71,
+    "nb_quartiers_officiel": 27,
+    "mairie": null,
+    "quartiers": [
+     {
+      "nom": "Ambassana",
+      "lat": 4.38298,
+      "lon": 18.54764,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711501",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Banga I",
+      "lat": 4.39719,
+      "lon": 18.55161,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711502",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Banga II",
+      "lat": 4.39156,
+      "lon": 18.55426,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711503",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Bangui Mpoko I",
+      "lat": 4.39222,
+      "lon": 18.53358,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711504",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Bangui Mpoko II",
+      "lat": 4.39805,
+      "lon": 18.53173,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711505",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Basse Kotto",
+      "lat": 4.37967,
+      "lon": 18.55104,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711506",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Bataillon I",
+      "lat": 4.39323,
+      "lon": 18.54149,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711507",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Bazanga",
+      "lat": 4.38375,
+      "lon": 18.54129,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711508",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Benz-vi Centre",
+      "lat": 4.38101,
+      "lon": 18.55505,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711509",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Benz-vi I",
+      "lat": 4.3848,
+      "lon": 18.55707,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711510",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Benz-vi II",
+      "lat": 4.37733,
+      "lon": 18.55968,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711511",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Bondagbi",
+      "lat": 4.3994,
+      "lon": 18.53693,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711512",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Braza",
+      "lat": 4.38617,
+      "lon": 18.54206,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711513",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Edville",
+      "lat": 4.38904,
+      "lon": 18.53904,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711514",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Kaya",
+      "lat": 4.39971,
+      "lon": 18.54218,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711515",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Kolongo I",
+      "lat": 4.38672,
+      "lon": 18.53466,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711516",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Kolongo II",
+      "lat": 4.38796,
+      "lon": 18.53721,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711517",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Malimaka",
+      "lat": 4.39419,
+      "lon": 18.54448,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711518",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Mustapha",
+      "lat": 4.38721,
+      "lon": 18.54512,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711519",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Ngouciment",
+      "lat": 4.38494,
+      "lon": 18.55037,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711520",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Ngouciment I",
+      "lat": 4.3898,
+      "lon": 18.55138,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711521",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Ngouciment II",
+      "lat": 4.39642,
+      "lon": 18.5493,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711522",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Ngouciment III",
+      "lat": 4.39679,
+      "lon": 18.54684,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711523",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Sara Blague",
+      "lat": 4.38219,
+      "lon": 18.54436,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711524",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Sénégalais Baidi",
+      "lat": 4.38483,
+      "lon": 18.53898,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711525",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Vara",
+      "lat": 4.39429,
+      "lon": 18.53739,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711526",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Walingba I",
+      "lat": 4.38941,
+      "lon": 18.54764,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711527",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Walingba II",
+      "lat": 4.39027,
+      "lon": 18.54005,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711528",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Ngbenguewe",
+      "lat": 4.38657,
+      "lon": 18.53541,
+      "source": "reach-agora-2019",
+      "precision": "etiquette-carte-georef (~100 m)",
+      "note": "nom relevé sur la carte AGORA/REACH 2019 ; absent de la base 2015 (possible renommage/subdivision)"
+     },
+     {
+      "nom": "Miskine",
+      "lat": 4.39303,
+      "lon": 18.54874,
+      "source": "osm-poi",
+      "precision": "approx",
+      "note": "approx: Marché Miskine (OSM) ; secteur populaire autour du marché"
+     }
+    ]
+   },
+   {
+    "numero": 6,
+    "nom": "6e arrondissement",
+    "centre": [
+     4.34936,
+     18.54177
+    ],
+    "chef_lieu": null,
+    "population": 120983,
+    "population_annee": 2021,
+    "population_source": "ICASEES estimation 2021 (via Wikipedia FR / citypopulation.de)",
+    "population_recensement_2003": 85404,
+    "superficie_km2": 6.7,
+    "superficie_km2_polygone": 7.03,
+    "nb_quartiers_officiel": 22,
+    "mairie": null,
+    "quartiers": [
+     {
+      "nom": "92 Logements",
+      "lat": 4.3548,
+      "lon": 18.54106,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711601",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Bogbaya",
+      "lat": 4.35482,
+      "lon": 18.53497,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711602",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Gbanikola II",
+      "lat": 4.32991,
+      "lon": 18.54304,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711603",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Kpéténé I",
+      "lat": 4.36496,
+      "lon": 18.54142,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711605",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Kpéténé II",
+      "lat": 4.3617,
+      "lon": 18.541,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711606",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Kpéténé III",
+      "lat": 4.36096,
+      "lon": 18.54376,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711607",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Kpéténé IV",
+      "lat": 4.35663,
+      "lon": 18.54741,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711608",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Kpéténé Saint Jacques",
+      "lat": 4.36334,
+      "lon": 18.54761,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711609",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Kpéténé V",
+      "lat": 4.35989,
+      "lon": 18.54775,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711610",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Linguissa I",
+      "lat": 4.35122,
+      "lon": 18.54781,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711611",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Linguissa II",
+      "lat": 4.34927,
+      "lon": 18.54499,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711612",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Mandja Otto",
+      "lat": 4.33748,
+      "lon": 18.54333,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711613",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Mbossoro",
+      "lat": 4.34753,
+      "lon": 18.53661,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711614",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Modoua",
+      "lat": 4.35245,
+      "lon": 18.53538,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711615",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Mokalp",
+      "lat": 4.35811,
+      "lon": 18.54042,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711616",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Pétévo",
+      "lat": 4.34344,
+      "lon": 18.54298,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711617",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Sandoubé",
+      "lat": 4.35868,
+      "lon": 18.5332,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711618",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Sapéké I",
+      "lat": 4.35135,
+      "lon": 18.55098,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711619",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Sapéké III",
+      "lat": 4.35405,
+      "lon": 18.54713,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711620",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Zoubé",
+      "lat": 4.3636,
+      "lon": 18.5375,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711621",
+      "precision": "centroide-polygone"
+     }
+    ]
+   },
+   {
+    "numero": 7,
+    "nom": "7e arrondissement",
+    "centre": [
+     4.37397,
+     18.61708
+    ],
+    "chef_lieu": null,
+    "population": 98942,
+    "population_annee": 2021,
+    "population_source": "ICASEES estimation 2021 (via Wikipedia FR / citypopulation.de)",
+    "population_recensement_2003": 43841,
+    "superficie_km2": 17.92,
+    "superficie_km2_polygone": 12.36,
+    "nb_quartiers_officiel": 38,
+    "mairie": null,
+    "quartiers": [
+     {
+      "nom": "Camp Kassat",
+      "lat": 4.38453,
+      "lon": 18.60887,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711701",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Gbangouma I",
+      "lat": 4.37612,
+      "lon": 18.61999,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711703",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Gbangouma IV",
+      "lat": 4.37621,
+      "lon": 18.61417,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711704",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Ndress I",
+      "lat": 4.39213,
+      "lon": 18.6022,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711705",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Ngougbe",
+      "lat": 4.37246,
+      "lon": 18.61772,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711706",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Saint Paul",
+      "lat": 4.37349,
+      "lon": 18.61366,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711707",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Saint Paul II",
+      "lat": 4.36874,
+      "lon": 18.61128,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711708",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Ouango",
+      "lat": 4.36642,
+      "lon": 18.62047,
+      "source": "osm-poi",
+      "precision": "approx",
+      "note": "approx: position du Centre de santé urbain de Ouango (OSM)"
+     },
+     {
+      "nom": "Sao",
+      "lat": 4.36675,
+      "lon": 18.62399,
+      "source": "osm-poi",
+      "precision": "approx",
+      "note": "approx: école « Sao » (OSM)"
+     },
+     {
+      "nom": "Ngaragba",
+      "lat": 4.37583,
+      "lon": 18.60544,
+      "source": "osm-poi",
+      "precision": "approx",
+      "note": "approx: école « Ngaragba » (OSM) ; maison d'arrêt de Ngaragba voisine"
+     },
+     {
+      "nom": "Kassaï",
+      "lat": 4.38413,
+      "lon": 18.60854,
+      "source": "osm-poi",
+      "precision": "approx",
+      "note": "approx: Camp du Kassaï (OSM, landuse=military) ; probablement = « Camp Kassat » de la base REACH"
+     },
+     {
+      "nom": "Mbongossoua",
+      "lat": null,
+      "lon": null,
+      "source": "presse",
+      "precision": "inconnue",
+      "note": "quartier cité dans la presse, non localisé"
+     }
+    ],
+    "polygones_sans_nom": 15
+   },
+   {
+    "numero": 8,
+    "nom": "8e arrondissement",
+    "centre": [
+     4.41382,
+     18.53768
+    ],
+    "chef_lieu": null,
+    "population": 122303,
+    "population_annee": 2021,
+    "population_source": "ICASEES estimation 2021 (via Wikipedia FR / citypopulation.de)",
+    "population_recensement_2003": 82827,
+    "superficie_km2": 6.22,
+    "superficie_km2_polygone": 6.4,
+    "nb_quartiers_officiel": 18,
+    "mairie": null,
+    "quartiers": [
+     {
+      "nom": "Galabadja I",
+      "lat": 4.41252,
+      "lon": 18.53896,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711801",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Galabadja II",
+      "lat": 4.41248,
+      "lon": 18.53417,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711802",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Galabadja IV",
+      "lat": 4.40901,
+      "lon": 18.53857,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711803",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Galabadja Sinistrés",
+      "lat": 4.42059,
+      "lon": 18.54049,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711805",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Galabadja VI",
+      "lat": 4.41808,
+      "lon": 18.52943,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711804",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Lipia II",
+      "lat": 4.41463,
+      "lon": 18.54811,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711806",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Lipia III",
+      "lat": 4.42076,
+      "lon": 18.54701,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711807",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Ngongonon I",
+      "lat": 4.40884,
+      "lon": 18.544,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711808",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Ngongonon II",
+      "lat": 4.40485,
+      "lon": 18.53318,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711809",
+      "precision": "centroide-polygone",
+      "note": "plusieurs polygones portant ce nom dans la source ; centroïde pondéré"
+     },
+     {
+      "nom": "Ngongonon III",
+      "lat": 4.40639,
+      "lon": 18.54348,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711810",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Ngongonon IV",
+      "lat": 4.41126,
+      "lon": 18.5446,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711811",
+      "precision": "centroide-polygone",
+      "note": "deux polygones distincts portent ce nom dans la source (doublon REACH)"
+     },
+     {
+      "nom": "Ngongonon IV",
+      "lat": 4.41469,
+      "lon": 18.53357,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711802",
+      "precision": "centroide-polygone",
+      "note": "deux polygones distincts portent ce nom dans la source (doublon REACH)"
+     },
+     {
+      "nom": "Ngongonon V",
+      "lat": 4.40731,
+      "lon": 18.53024,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711812",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Ngongonon VI",
+      "lat": 4.40381,
+      "lon": 18.54118,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711813",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Ngongonon VII",
+      "lat": 4.41251,
+      "lon": 18.52872,
+      "source": "reach-ocha-2015",
+      "pcode": "CF711814",
+      "precision": "centroide-polygone"
+     },
+     {
+      "nom": "Combattant",
+      "lat": 4.40308,
+      "lon": 18.53572,
+      "source": "osm-poi",
+      "precision": "approx",
+      "note": "approx: église « Coopération de Maranatha (Combattant) » (OSM) ; secteur autour du marché Combattant"
+     }
+    ]
+   }
+  ]
+ },
+ "bimbo": {
+  "centre": [
+   4.32281,
+   18.52488
+  ],
+  "population": 348802,
+  "population_source": "Wikipedia FR (tableau Grand Bangui 2021)",
+  "note": "La commune de Bimbo (ADM3 geoBoundaries) couvre ~3 190 km² ; seuls les quartiers périurbains proches de Bangui sont listés.",
+  "quartiers": [
+   {
+    "nom": "Aéroport",
+    "lat": 4.39685,
+    "lon": 18.52269,
+    "source": "reach-ocha-2015",
+    "precision": "centroide-polygone"
+   },
+   {
+    "nom": "Bala",
+    "lat": 4.41226,
+    "lon": 18.505,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Balapa I",
+    "lat": 4.32033,
+    "lon": 18.53019,
+    "source": "reach-ocha-2015",
+    "precision": "centroide-polygone"
+   },
+   {
+    "nom": "Balapa II",
+    "lat": 4.32591,
+    "lon": 18.53055,
+    "source": "reach-ocha-2015",
+    "precision": "centroide-polygone"
+   },
+   {
+    "nom": "Batalimo I",
+    "lat": 4.32033,
+    "lon": 18.51808,
+    "source": "reach-ocha-2015",
+    "precision": "centroide-polygone"
+   },
+   {
+    "nom": "Batéré Samba",
+    "lat": 4.31962,
+    "lon": 18.45003,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "village"
+   },
+   {
+    "nom": "Bercail Aéroport",
+    "lat": 4.38776,
+    "lon": 18.51757,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Bercail Centre",
+    "lat": 4.3916,
+    "lon": 18.51592,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Bercail Fontaine",
+    "lat": 4.39523,
+    "lon": 18.51378,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Boeing Canal",
+    "lat": 4.38141,
+    "lon": 18.51818,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Bordou",
+    "lat": 4.29458,
+    "lon": 18.54479,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "hamlet"
+   },
+   {
+    "nom": "Bossouambo",
+    "lat": 4.38596,
+    "lon": 18.48903,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Bossouamo",
+    "lat": 4.39537,
+    "lon": 18.46489,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "village"
+   },
+   {
+    "nom": "Bozorou",
+    "lat": 4.30162,
+    "lon": 18.54302,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "hamlet"
+   },
+   {
+    "nom": "Cité Aéroport",
+    "lat": 4.40742,
+    "lon": 18.51078,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Cité Bercail 1",
+    "lat": 4.39867,
+    "lon": 18.51155,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Cité Caritas",
+    "lat": 4.40143,
+    "lon": 18.50345,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Cité Carmel",
+    "lat": 4.38512,
+    "lon": 18.51054,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Cité Dameca",
+    "lat": 4.37171,
+    "lon": 18.52466,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Cité de la Paix 1",
+    "lat": 4.3707,
+    "lon": 18.50908,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Cité de la Paix 2",
+    "lat": 4.37222,
+    "lon": 18.50384,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Cité Gbakassa 1",
+    "lat": 4.38555,
+    "lon": 18.51427,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Cité Gbakassa 2",
+    "lat": 4.39205,
+    "lon": 18.51022,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Cité Scadrile",
+    "lat": 4.40322,
+    "lon": 18.51054,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Coline",
+    "lat": 4.38461,
+    "lon": 18.58662,
+    "source": "reach-ocha-2015",
+    "precision": "centroide-polygone"
+   },
+   {
+    "nom": "Damala 2",
+    "lat": 4.41799,
+    "lon": 18.52329,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Damala 3",
+    "lat": 4.41667,
+    "lon": 18.51185,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Damala Aéroport",
+    "lat": 4.41733,
+    "lon": 18.51885,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Ebou",
+    "lat": 4.26414,
+    "lon": 18.56073,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "hamlet"
+   },
+   {
+    "nom": "Gbakassa Bercail",
+    "lat": 4.38922,
+    "lon": 18.5134,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Gbokila",
+    "lat": 4.27605,
+    "lon": 18.41242,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "village"
+   },
+   {
+    "nom": "Guitangola 3",
+    "lat": 4.35793,
+    "lon": 18.52794,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Guitangola Source",
+    "lat": 4.36121,
+    "lon": 18.52603,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Karangondo",
+    "lat": 4.38415,
+    "lon": 18.50571,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Kette Goussa",
+    "lat": 4.37803,
+    "lon": 18.52025,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Kokoro 1",
+    "lat": 4.37342,
+    "lon": 18.51971,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Kokoro 1 Suite",
+    "lat": 4.38013,
+    "lon": 18.5144,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Kokoro 2",
+    "lat": 4.37411,
+    "lon": 18.52617,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Kokoro 3",
+    "lat": 4.37107,
+    "lon": 18.51705,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Kokoro Dameca",
+    "lat": 4.37436,
+    "lon": 18.52393,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Kokoro II Suite",
+    "lat": 4.38456,
+    "lon": 18.51776,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Kokoro Source",
+    "lat": 4.37298,
+    "lon": 18.51386,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Kpalongo",
+    "lat": 4.31336,
+    "lon": 18.47728,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "village"
+   },
+   {
+    "nom": "Lilantou",
+    "lat": 4.27186,
+    "lon": 18.50374,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "village"
+   },
+   {
+    "nom": "Maka1",
+    "lat": 4.26547,
+    "lon": 18.47066,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "village"
+   },
+   {
+    "nom": "Mokpoto I",
+    "lat": 4.26898,
+    "lon": 18.52832,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "village"
+   },
+   {
+    "nom": "MPoko Bac",
+    "lat": 4.32941,
+    "lon": 18.53652,
+    "source": "reach-ocha-2015",
+    "precision": "centroide-polygone"
+   },
+   {
+    "nom": "Ndia",
+    "lat": 4.28856,
+    "lon": 18.54643,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "hamlet"
+   },
+   {
+    "nom": "Ngou Cater 1",
+    "lat": 4.37821,
+    "lon": 18.51798,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Ngou Cater 2",
+    "lat": 4.37658,
+    "lon": 18.51573,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Ngou Courant",
+    "lat": 4.37871,
+    "lon": 18.50755,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Nzongo",
+    "lat": 4.3637,
+    "lon": 18.4872,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Pélémongo",
+    "lat": 4.36495,
+    "lon": 18.49985,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "village"
+   },
+   {
+    "nom": "Pélémongou",
+    "lat": 4.36229,
+    "lon": 18.50175,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Pétévo",
+    "lat": 4.33352,
+    "lon": 18.52768,
+    "source": "reach-ocha-2015",
+    "precision": "centroide-polygone"
+   },
+   {
+    "nom": "PK12",
+    "lat": 4.43971,
+    "lon": 18.5267,
+    "source": "reach-ocha-2015",
+    "precision": "centroide-polygone"
+   },
+   {
+    "nom": "Plateau",
+    "lat": 4.36288,
+    "lon": 18.52387,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Poto-Poto",
+    "lat": 4.30647,
+    "lon": 18.53962,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "village"
+   },
+   {
+    "nom": "Poto Poto I",
+    "lat": 4.43478,
+    "lon": 18.54539,
+    "source": "reach-ocha-2015",
+    "precision": "centroide-polygone"
+   },
+   {
+    "nom": "Sabongo",
+    "lat": 4.26892,
+    "lon": 18.44406,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "village"
+   },
+   {
+    "nom": "Sabrola",
+    "lat": 4.32576,
+    "lon": 18.51712,
+    "source": "reach-ocha-2015",
+    "precision": "centroide-polygone"
+   },
+   {
+    "nom": "Sakai I",
+    "lat": 4.41297,
+    "lon": 18.47156,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "village"
+   },
+   {
+    "nom": "Sakai II",
+    "lat": 4.421,
+    "lon": 18.47289,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "village"
+   },
+   {
+    "nom": "Sakpa",
+    "lat": 4.31795,
+    "lon": 18.45941,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "village"
+   },
+   {
+    "nom": "Sakpabrola",
+    "lat": 4.41139,
+    "lon": 18.49086,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Sambia",
+    "lat": 4.40098,
+    "lon": 18.48918,
+    "source": "reach-agora-2019",
+    "precision": "etiquette-carte-georef (~100 m)"
+   },
+   {
+    "nom": "Sekia",
+    "lat": 4.31164,
+    "lon": 18.41387,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "village"
+   },
+   {
+    "nom": "Sobo",
+    "lat": 4.27769,
+    "lon": 18.5516,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "hamlet"
+   },
+   {
+    "nom": "Talo",
+    "lat": 4.25825,
+    "lon": 18.49308,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "village"
+   },
+   {
+    "nom": "Yakoli",
+    "lat": 4.25302,
+    "lon": 18.56401,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "hamlet"
+   },
+   {
+    "nom": "Zila",
+    "lat": 4.31308,
+    "lon": 18.48541,
+    "source": "osm",
+    "precision": "noeud-osm",
+    "osm_place": "village"
+   }
+  ]
+ },
+ "begoua": {
+  "centre": [
+   4.45301,
+   18.53381
+  ],
+  "population": 264067,
+  "population_source": "OSM / Wikipedia FR (2021)",
+  "quartiers": [
+   {
+    "nom": "PK12",
+    "lat": 4.45067,
+    "lon": 18.53519,
+    "source": "osm",
+    "precision": "noeud-osm"
+   }
+  ]
+ },
+ "poi": [
+  {
+   "nom": "Hôtel de Ville de Bangui (Mairie centrale)",
+   "type": "mairie",
+   "commune": "bangui",
+   "arrondissement": 1,
+   "lat": 4.36359,
+   "lon": 18.58352,
+   "source": "osm way/102214209"
+  },
+  {
+   "nom": "Mairie du 3e arrondissement",
+   "type": "mairie",
+   "commune": "bangui",
+   "arrondissement": 3,
+   "lat": 4.3744,
+   "lon": 18.53802,
+   "source": "carte AGORA/REACH 3e arr. 2019 (étiquette géoréférencée, ~100 m)"
+  },
+  {
+   "nom": "Mairie de Bimbo",
+   "type": "mairie",
+   "commune": "bimbo",
+   "arrondissement": null,
+   "lat": 4.32289,
+   "lon": 18.52485,
+   "source": "osm way/191587081"
+  },
+  {
+   "nom": "Mairie de Bégoua",
+   "type": "mairie",
+   "commune": "begoua",
+   "arrondissement": null,
+   "lat": 4.45302,
+   "lon": 18.53381,
+   "source": "osm way/212710100"
+  },
+  {
+   "nom": "Marché Central (PK0)",
+   "type": "marche",
+   "commune": "bangui",
+   "arrondissement": 1,
+   "lat": 4.36125,
+   "lon": 18.58453,
+   "source": "osm node/2383132466"
+  },
+  {
+   "nom": "Marché de PK5 (Km5)",
+   "type": "marche",
+   "commune": "bangui",
+   "arrondissement": 3,
+   "lat": 4.37003,
+   "lon": 18.5383,
+   "source": "osm node/2001129520 (marketplace sans nom) + carte AGORA 2019"
+  },
+  {
+   "nom": "Marché Kokoro",
+   "type": "marche",
+   "commune": "bangui",
+   "arrondissement": 3,
+   "lat": 4.36979,
+   "lon": 18.53659,
+   "source": "carte AGORA/REACH 2019 (~100 m)"
+  },
+  {
+   "nom": "Marché Sambo",
+   "type": "marche",
+   "commune": "bangui",
+   "arrondissement": 3,
+   "lat": 4.3754,
+   "lon": 18.53865,
+   "source": "carte AGORA/REACH 2019 (~100 m)"
+  },
+  {
+   "nom": "Marché Miskine",
+   "type": "marche",
+   "commune": "bangui",
+   "arrondissement": 5,
+   "lat": 4.39309,
+   "lon": 18.54874,
+   "source": "osm way/596757623"
+  },
+  {
+   "nom": "Marché Combattant",
+   "type": "marche",
+   "commune": "bangui",
+   "arrondissement": 8,
+   "lat": 4.40308,
+   "lon": 18.53572,
+   "source": "APPROX: église « Combattant » (osm node/12709066301) ; emplacement exact du marché non vérifié"
+  },
+  {
+   "nom": "Marché de Pétévo (probable)",
+   "type": "marche",
+   "commune": "bangui",
+   "arrondissement": 6,
+   "lat": 4.34881,
+   "lon": 18.54237,
+   "source": "osm node/8956658738 (marketplace sans nom, secteur Pétévo/Linguissa) — à confirmer"
+  },
+  {
+   "nom": "Marché de Ouango (probable)",
+   "type": "marche",
+   "commune": "bangui",
+   "arrondissement": 7,
+   "lat": 4.36546,
+   "lon": 18.62209,
+   "source": "osm node/4637264306 (marketplace sans nom, secteur Ouango) — à confirmer"
+  },
+  {
+   "nom": "Marché de Lakouanga (probable)",
+   "type": "marche",
+   "commune": "bangui",
+   "arrondissement": 2,
+   "lat": 4.36182,
+   "lon": 18.56524,
+   "source": "osm node/8944405972 (marketplace sans nom) — à confirmer"
+  },
+  {
+   "nom": "Marché d'Artisanat",
+   "type": "marche",
+   "commune": "bangui",
+   "arrondissement": 1,
+   "lat": 4.368,
+   "lon": 18.57653,
+   "source": "osm node/4637748534"
+  },
+  {
+   "nom": "Hôpital Communautaire",
+   "type": "sante",
+   "commune": "bangui",
+   "arrondissement": 5,
+   "lat": 4.38758,
+   "lon": 18.55655,
+   "source": "osm way/188879859"
+  },
+  {
+   "nom": "Hôpital de l'Amitié (Sino-Centrafricaine)",
+   "type": "sante",
+   "commune": "bangui",
+   "arrondissement": 4,
+   "lat": 4.40914,
+   "lon": 18.55315,
+   "source": "osm relation/12837198"
+  },
+  {
+   "nom": "Complexe pédiatrique de Bangui",
+   "type": "sante",
+   "commune": "bangui",
+   "arrondissement": 1,
+   "lat": 4.3723,
+   "lon": 18.57474,
+   "source": "osm way/783882037"
+  },
+  {
+   "nom": "CNHU de Bangui (Centre National Hospitalier Universitaire)",
+   "type": "sante",
+   "commune": "bangui",
+   "arrondissement": 1,
+   "lat": 4.37156,
+   "lon": 18.57567,
+   "source": "osm way/188769694"
+  },
+  {
+   "nom": "Institut Pasteur de Bangui",
+   "type": "sante",
+   "commune": "bangui",
+   "arrondissement": 1,
+   "lat": 4.3732,
+   "lon": 18.57354,
+   "source": "osm way/783882035"
+  },
+  {
+   "nom": "Hôpital Maman Elisabeth Domitien (Bimbo)",
+   "type": "sante",
+   "commune": "bimbo",
+   "arrondissement": null,
+   "lat": 4.32363,
+   "lon": 18.52199,
+   "source": "osm way/398338629"
+  },
+  {
+   "nom": "Hôpital de district de Bégoua",
+   "type": "sante",
+   "commune": "begoua",
+   "arrondissement": null,
+   "lat": 4.45328,
+   "lon": 18.53402,
+   "source": "osm node/2225279274"
+  },
+  {
+   "nom": "Hôpital Emergency (pédiatrie/chirurgie, ONG)",
+   "type": "sante",
+   "commune": "bangui",
+   "arrondissement": 1,
+   "lat": 4.39192,
+   "lon": 18.56082,
+   "source": "osm relation/2841624"
+  },
+  {
+   "nom": "Centre de santé urbain de Ouango",
+   "type": "sante",
+   "commune": "bangui",
+   "arrondissement": 7,
+   "lat": 4.36642,
+   "lon": 18.62047,
+   "source": "osm node/2225615058"
+  },
+  {
+   "nom": "Centre de santé urbain des Castors",
+   "type": "sante",
+   "commune": "bangui",
+   "arrondissement": 3,
+   "lat": 4.37772,
+   "lon": 18.54798,
+   "source": "osm node/2225514666"
+  },
+  {
+   "nom": "Centre de santé urbain de Pétévo",
+   "type": "sante",
+   "commune": "bangui",
+   "arrondissement": 6,
+   "lat": 4.3454,
+   "lon": 18.54322,
+   "source": "osm node/2225470752"
+  },
+  {
+   "nom": "Centre de santé urbain de Lakouanga",
+   "type": "sante",
+   "commune": "bangui",
+   "arrondissement": 2,
+   "lat": 4.36123,
+   "lon": 18.55543,
+   "source": "osm node/2225249940"
+  },
+  {
+   "nom": "Cimetière (OSM « Bangui », chrétien) — secteur Ndrès",
+   "type": "cimetiere",
+   "commune": "bangui",
+   "arrondissement": 7,
+   "lat": 4.39905,
+   "lon": 18.59585,
+   "source": "osm relation/12832353 ; nom local non vérifié"
+  },
+  {
+   "nom": "Cimetière musulman (secteur Kokoro-Boeing / Gbakassa)",
+   "type": "cimetiere",
+   "commune": "bimbo",
+   "arrondissement": null,
+   "lat": 4.39195,
+   "lon": 18.50214,
+   "source": "carte AGORA/REACH Bimbo 2019 (~100 m)"
+  },
+  {
+   "nom": "Stade Barthélemy Boganda (Stade 20 000 places)",
+   "type": "stade",
+   "commune": "bangui",
+   "arrondissement": 1,
+   "lat": 4.37438,
+   "lon": 18.56431,
+   "source": "osm way/235317733"
+  },
+  {
+   "nom": "Stade Bonga-Bonga",
+   "type": "stade",
+   "commune": "bangui",
+   "arrondissement": 1,
+   "lat": 4.36884,
+   "lon": 18.57199,
+   "source": "osm way/188497852"
+  },
+  {
+   "nom": "Place de la République / Point Kilomètre 0 (PK0)",
+   "type": "autre",
+   "commune": "bangui",
+   "arrondissement": 1,
+   "lat": 4.36195,
+   "lon": 18.58291,
+   "source": "osm node/1984367557"
+  },
+  {
+   "nom": "Place des Martyrs (rond-point)",
+   "type": "autre",
+   "commune": "bangui",
+   "arrondissement": 1,
+   "lat": 4.37327,
+   "lon": 18.56284,
+   "source": "osm node/4012446047"
+  },
+  {
+   "nom": "Place Marabena (rond-point Colombe)",
+   "type": "autre",
+   "commune": "bangui",
+   "arrondissement": 5,
+   "lat": 4.39553,
+   "lon": 18.55408,
+   "source": "osm node/3440786791"
+  },
+  {
+   "nom": "Place du Cinquantenaire",
+   "type": "autre",
+   "commune": "bangui",
+   "arrondissement": 1,
+   "lat": 4.39612,
+   "lon": 18.55867,
+   "source": "osm node/2382718594"
+  },
+  {
+   "nom": "Place des Nations Unies",
+   "type": "autre",
+   "commune": "bangui",
+   "arrondissement": 2,
+   "lat": 4.3657,
+   "lon": 18.56156,
+   "source": "osm node/5246878601"
+  },
+  {
+   "nom": "Jardin de la Mairie",
+   "type": "autre",
+   "commune": "bangui",
+   "arrondissement": 1,
+   "lat": 4.36509,
+   "lon": 18.57359,
+   "source": "osm way/316073499"
+  },
+  {
+   "nom": "Palais de Justice de Bangui",
+   "type": "autre",
+   "commune": "bangui",
+   "arrondissement": 1,
+   "lat": 4.36521,
+   "lon": 18.58166,
+   "source": "osm node/4637140692"
+  },
+  {
+   "nom": "Commissariat central de Bangui",
+   "type": "autre",
+   "commune": "bangui",
+   "arrondissement": 1,
+   "lat": 4.38676,
+   "lon": 18.56258,
+   "source": "osm way/1184515990"
+  },
+  {
+   "nom": "Maison des Jeunes et de la Culture du 1er arrondissement",
+   "type": "autre",
+   "commune": "bangui",
+   "arrondissement": 1,
+   "lat": 4.3694,
+   "lon": 18.57164,
+   "source": "osm node/2277007280"
+  },
+  {
+   "nom": "Aéroport international Bangui M'Poko",
+   "type": "autre",
+   "commune": "bimbo",
+   "arrondissement": null,
+   "lat": 4.39592,
+   "lon": 18.52333,
+   "source": "osm (Nominatim)"
+  },
+  {
+   "nom": "Mairie du 1er arrondissement (centre d'état civil)",
+   "type": "etat-civil",
+   "commune": "bangui",
+   "arrondissement": 1,
+   "lat": null,
+   "lon": null,
+   "source": "emplacement non trouvé dans OSM ni dans les sources consultées"
+  },
+  {
+   "nom": "Mairie du 2e arrondissement (centre d'état civil)",
+   "type": "etat-civil",
+   "commune": "bangui",
+   "arrondissement": 2,
+   "lat": null,
+   "lon": null,
+   "source": "emplacement non trouvé dans OSM ni dans les sources consultées"
+  },
+  {
+   "nom": "Mairie du 4e arrondissement (centre d'état civil)",
+   "type": "etat-civil",
+   "commune": "bangui",
+   "arrondissement": 4,
+   "lat": null,
+   "lon": null,
+   "source": "emplacement non trouvé dans OSM ni dans les sources consultées"
+  },
+  {
+   "nom": "Mairie du 5e arrondissement (centre d'état civil)",
+   "type": "etat-civil",
+   "commune": "bangui",
+   "arrondissement": 5,
+   "lat": null,
+   "lon": null,
+   "source": "emplacement non trouvé dans OSM ni dans les sources consultées"
+  },
+  {
+   "nom": "Mairie du 6e arrondissement (centre d'état civil)",
+   "type": "etat-civil",
+   "commune": "bangui",
+   "arrondissement": 6,
+   "lat": null,
+   "lon": null,
+   "source": "emplacement non trouvé dans OSM ni dans les sources consultées"
+  },
+  {
+   "nom": "Mairie du 7e arrondissement (centre d'état civil)",
+   "type": "etat-civil",
+   "commune": "bangui",
+   "arrondissement": 7,
+   "lat": null,
+   "lon": null,
+   "source": "emplacement non trouvé dans OSM ni dans les sources consultées"
+  },
+  {
+   "nom": "Mairie du 8e arrondissement (centre d'état civil)",
+   "type": "etat-civil",
+   "commune": "bangui",
+   "arrondissement": 8,
+   "lat": null,
+   "lon": null,
+   "source": "emplacement non trouvé dans OSM ni dans les sources consultées"
+  }
+ ]
+}

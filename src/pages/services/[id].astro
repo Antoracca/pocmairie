@@ -1,0 +1,344 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Icon from '../../components/Icon.astro';
+import { SERVICES, CATEGORIES, montant, montantEstIndicatif, type Service } from '../../data/services';
+
+export function getStaticPaths() {
+  return SERVICES.map((s) => ({ params: { id: s.id }, props: { s } }));
+}
+const { s } = Astro.props as { s: Service };
+const cat = CATEGORIES[s.categorie];
+const m = montant(s);
+const fmt = (n: number) => (n ? new Intl.NumberFormat('fr-FR').format(n) + ' FCFA' : 'Gratuit');
+const similaires = SERVICES.filter((x) => x.categorie === s.categorie && x.id !== s.id).slice(0, 4);
+const publics: Record<string, string> = { citoyen: 'Particuliers', entreprise: 'Entreprises', association: 'Associations' };
+const dispo = s.en_ligne === 'disponible';
+---
+
+<Layout title={s.titre} description={s.description.slice(0, 155)}>
+  <section class="mesh page-head">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Fil d’Ariane">
+        <a href="/">Accueil</a><span>/</span><a href="/services">Démarches</a><span>/</span><a href={`/services?cat=${s.categorie}`}>{cat.label}</a>
+      </nav>
+      <div class="tags">
+        <span class="pill pill-bangui"><Icon name={cat.icon} size={16} /> {cat.label}</span>
+        {dispo ? <span class="pill pill-success pill-dot">Disponible en ligne</span> : <span class="pill pill-soon">Bientôt en ligne</span>}
+      </div>
+      <h1 class="display-xl">{s.titre}</h1>
+      <p class="body-lg">{s.description}</p>
+    </div>
+  </section>
+
+  <div class="container layout">
+    <div class="main">
+      <div class="facts">
+        <div class="fact">
+          <Icon name="coins" />
+          <div>
+            <span class="caption">Coût</span>
+            <b class="tnum">{fmt(m)}</b>
+            {montantEstIndicatif(s) && <small>Montant indicatif (démo)</small>}
+          </div>
+        </div>
+        <div class="fact">
+          <Icon name="clock" />
+          <div><span class="caption">Délai</span><b>{s.delai}</b></div>
+        </div>
+        <div class="fact">
+          <Icon name="building" />
+          <div><span class="caption">Service</span><b>{s.service}</b></div>
+        </div>
+        <div class="fact">
+          <Icon name="users" />
+          <div><span class="caption">Pour qui</span><b>{s.public.map((p) => publics[p] ?? p).join(', ')}</b></div>
+        </div>
+      </div>
+
+      <section class="block">
+        <h2 class="heading-lg">Pièces à fournir</h2>
+        <p class="caption">Préparez-les avant de commencer : une photo nette prise avec votre téléphone suffit.</p>
+        <ul class="pieces">
+          {s.pieces.map((p) => (
+            <li><span class="ck"><Icon name="check" size={14} /></span>{p}</li>
+          ))}
+        </ul>
+      </section>
+
+      <section class="block">
+        <h2 class="heading-lg">Comment ça se passe</h2>
+        <ol class="flow">
+          <li><b>Remplissez le formulaire</b><span>3 à 5 minutes, depuis votre téléphone.</span></li>
+          <li><b>{m ? 'Payez par Mobile Money ou au guichet' : 'Aucun paiement'}</b><span>{m ? 'Un reçu officiel vous est envoyé par SMS.' : 'Cette démarche est gratuite.'}</span></li>
+          <li><b>Un agent traite votre dossier</b><span>Vous êtes prévenu par SMS à chaque étape.</span></li>
+          <li><b>Retirez votre document</b><span>Au guichet de votre choix, avec votre code de retrait.</span></li>
+        </ol>
+      </section>
+
+      {s.cout_note && (
+        <p class="note"><Icon name="info" size={16} /> <span>{s.cout_note}</span></p>
+      )}
+      {s.source && <p class="src">Source : {s.source}</p>}
+    </div>
+
+    <aside class="side">
+      <div class="card card-float cta-card">
+        <p class="caption">Montant à régler</p>
+        <p class="amount tnum">{fmt(m)}</p>
+        {
+          dispo ? (
+            <a href={`/demarche/${s.id}`} class="btn btn-primary btn-block">Commencer la démarche <Icon name="arrowRight" size={18} /></a>
+          ) : (
+            <>
+              <a href="/rendez-vous" class="btn btn-primary btn-block">Prendre rendez-vous en mairie</a>
+              <p class="caption" style="margin-top:10px">Cette démarche sera bientôt disponible en ligne. En attendant, réservez un créneau pour éviter l’attente.</p>
+            </>
+          )
+        }
+        <a href="/suivi" class="btn btn-ghost btn-block" style="margin-top:8px">J’ai déjà un numéro de dossier</a>
+      </div>
+    </aside>
+  </div>
+
+  {
+    similaires.length > 0 && (
+      <section class="section section-soft">
+        <div class="container">
+          <h2 class="heading-lg" style="margin-bottom:16px">Démarches similaires</h2>
+          <div class="sim">
+            {similaires.map((x) => (
+              <a href={`/services/${x.id}`} class="card card-link card-tight sim-i">
+                <span>{x.titre}</span>
+                <Icon name="chevronRight" size={18} />
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  <div class="sticky-cta">
+    <div>
+      <span class="caption">Coût</span>
+      <b class="tnum">{fmt(m)}</b>
+    </div>
+    {dispo ? <a href={`/demarche/${s.id}`} class="btn btn-primary">Commencer</a> : <a href="/rendez-vous" class="btn btn-primary">Rendez-vous</a>}
+  </div>
+</Layout>
+
+<style>
+  .tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+  .layout {
+    display: grid;
+    gap: 24px;
+    padding-bottom: 48px;
+  }
+  @media (min-width: 960px) {
+    .layout {
+      grid-template-columns: 1fr 340px;
+      gap: 48px;
+      align-items: start;
+    }
+  }
+  .facts {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1px;
+    background: var(--hairline);
+    border: 1px solid var(--hairline);
+    border-radius: var(--r-lg);
+    overflow: hidden;
+  }
+  @media (min-width: 560px) {
+    .facts {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  .fact {
+    display: flex;
+    gap: 12px;
+    padding: 16px;
+    background: #fff;
+  }
+  .fact :global(.ico) {
+    color: var(--primary);
+    margin-top: 2px;
+  }
+  .fact b {
+    display: block;
+    font-weight: 450;
+    font-size: 14.5px;
+    line-height: 1.4;
+  }
+  .fact small {
+    font-size: 12px;
+    color: var(--warning);
+  }
+  .block {
+    margin-top: 32px;
+  }
+  .block .caption {
+    margin: 6px 0 0;
+  }
+  .pieces {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0 0;
+    display: grid;
+    gap: 10px;
+  }
+  .pieces li {
+    display: flex;
+    gap: 12px;
+    padding: 12px 14px;
+    border: 1px solid var(--hairline);
+    border-radius: var(--r-md);
+    font-size: 14.5px;
+    line-height: 1.45;
+  }
+  .ck {
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--success-bg);
+    color: var(--success);
+  }
+  .flow {
+    list-style: none;
+    counter-reset: f;
+    padding: 0;
+    margin: 16px 0 0;
+  }
+  .flow li {
+    counter-increment: f;
+    position: relative;
+    padding: 0 0 18px 44px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .flow li::before {
+    content: counter(f);
+    position: absolute;
+    left: 0;
+    top: -2px;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--primary-tint);
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .flow li:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 13.5px;
+    top: 30px;
+    bottom: 2px;
+    width: 1px;
+    background: var(--hairline);
+  }
+  .flow b {
+    font-weight: 450;
+  }
+  .flow span {
+    font-size: 14px;
+    color: var(--ink-mute);
+  }
+  .note {
+    display: flex;
+    gap: 8px;
+    margin-top: 24px;
+    padding: 12px 14px;
+    background: var(--canvas-soft);
+    border-radius: var(--r-md);
+    font-size: 13px;
+    color: var(--ink-2);
+  }
+  .note :global(.ico) {
+    color: var(--info);
+    margin-top: 2px;
+  }
+  .src {
+    margin-top: 12px;
+    font-size: 11.5px;
+    color: var(--ink-mute);
+  }
+  .side {
+    display: none;
+  }
+  @media (min-width: 960px) {
+    .side {
+      display: block;
+      position: sticky;
+      top: calc(var(--header-h) + 24px);
+    }
+  }
+  .amount {
+    margin: 4px 0 18px;
+    font-size: 32px;
+    font-weight: 300;
+    letter-spacing: -0.8px;
+  }
+  .sim {
+    display: grid;
+    gap: 10px;
+  }
+  @media (min-width: 768px) {
+    .sim {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  .sim-i {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 14.5px;
+  }
+  .sticky-cta {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: calc(var(--bottomnav-h) + var(--safe-bottom));
+    z-index: 65;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 16px;
+    background: #fff;
+    border-top: 1px solid var(--hairline);
+    box-shadow: 0 -6px 20px rgba(13, 37, 61, 0.06);
+  }
+  .sticky-cta b {
+    display: block;
+    font-size: 17px;
+    font-weight: 450;
+  }
+  .sticky-cta .caption {
+    font-size: 12px;
+  }
+  @media (min-width: 960px) {
+    .sticky-cta {
+      display: none;
+    }
+  }
+  @media (max-width: 959px) {
+    .layout {
+      padding-bottom: 90px;
+    }
+  }
+</style>

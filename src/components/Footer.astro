@@ -1,0 +1,172 @@
+---
+import Icon from './Icon.astro';
+import { RESEAUX, CONTACTS } from '../data/elus';
+---
+
+<footer class="ftr">
+  <div class="container">
+    <div class="ftr-top">
+      <div class="ftr-brand">
+        <div class="row">
+          <img src="/images/logo-bangui.png" width="44" height="44" alt="" />
+          <div>
+            <p class="name">Mairie Connect</p>
+            <p class="caption">Le portail citoyen des communes de Bangui et Bimbo</p>
+          </div>
+        </div>
+        <p class="caption addr only-bangui">{CONTACTS.bangui.adresse}<br />{CONTACTS.bangui.horaires}</p>
+        <p class="caption addr only-bimbo">{CONTACTS.bimbo.adresse}<br />{CONTACTS.bimbo.horaires}</p>
+        <div class="socials">
+          {
+            RESEAUX.bangui.map((r) => (
+              <a href={r.url} target="_blank" rel="noopener" class="only-bangui" aria-label={r.label}>
+                <Icon name={r.icon} size={18} />
+              </a>
+            ))
+          }
+          {
+            RESEAUX.bimbo.map((r) => (
+              <a href={r.url} target="_blank" rel="noopener" class="only-bimbo" aria-label={r.label}>
+                <Icon name={r.icon} size={18} />
+              </a>
+            ))
+          }
+        </div>
+      </div>
+      <div class="cols">
+        <div>
+          <p class="h">Démarches</p>
+          <a href="/services?cat=etat-civil">État civil</a>
+          <a href="/services?cat=urbanisme">Urbanisme & foncier</a>
+          <a href="/services?cat=fiscalite">Taxes & recettes</a>
+          <a href="/services?cat=commerce">Commerce</a>
+        </div>
+        <div>
+          <p class="h">Citoyen</p>
+          <a href="/suivi">Suivre un dossier</a>
+          <a href="/signaler">Signaler un problème</a>
+          <a href="/rendez-vous">Prendre rendez-vous</a>
+          <a href="/verifier">Vérifier un document</a>
+        </div>
+        <div>
+          <p class="h">La Mairie</p>
+          <a href="/mairie">Élus & organisation</a>
+          <a href="/carte">Arrondissements & quartiers</a>
+          <a href="/actualites">Actualités</a>
+          <a href="/vision">Vision « Bangui numérique »</a>
+        </div>
+      </div>
+    </div>
+    <div class="ftr-bottom">
+      <span>© {new Date().getFullYear()} Mairie de Bangui · République centrafricaine — Unité · Dignité · Travail</span>
+      <span class="poc">Démonstrateur (POC) — données fictives · <button type="button" id="reset-demo">Réinitialiser la démo</button></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  import { resetDemo, toast } from '../lib/store';
+  document.getElementById('reset-demo')?.addEventListener('click', () => {
+    resetDemo();
+    toast('Données de démonstration réinitialisées', 'success');
+    setTimeout(() => location.reload(), 700);
+  });
+</script>
+
+<style>
+  .ftr {
+    border-top: 1px solid var(--hairline);
+    background: var(--canvas);
+    padding: var(--s-7) 0 var(--s-5);
+    color: var(--ink-mute);
+  }
+  .ftr-top {
+    display: grid;
+    gap: var(--s-6);
+  }
+  @media (min-width: 900px) {
+    .ftr-top {
+      grid-template-columns: 1.1fr 2fr;
+    }
+  }
+  .row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+  .row img {
+    border-radius: 8px;
+  }
+  .name {
+    margin: 0;
+    color: var(--ink);
+    font-weight: 500;
+  }
+  .row .caption {
+    margin: 2px 0 0;
+  }
+  .addr {
+    margin: 16px 0 0;
+  }
+  .socials {
+    display: flex;
+    gap: 8px;
+    margin-top: 16px;
+  }
+  .socials a {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid var(--hairline);
+    color: var(--ink-2);
+  }
+  .socials a:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+  .cols {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--s-5);
+  }
+  @media (min-width: 640px) {
+    .cols {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  .cols a {
+    display: block;
+    padding: 5px 0;
+    font-size: 14px;
+    color: var(--ink-mute);
+  }
+  .cols a:hover {
+    color: var(--primary);
+  }
+  .h {
+    margin: 0 0 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .ftr-bottom {
+    margin-top: var(--s-6);
+    padding-top: var(--s-4);
+    border-top: 1px solid var(--hairline);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12.5px;
+  }
+  .poc button {
+    border: 0;
+    background: none;
+    padding: 0;
+    color: var(--primary);
+    cursor: pointer;
+    font-size: inherit;
+  }
+</style>
