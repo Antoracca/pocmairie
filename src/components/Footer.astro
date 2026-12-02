@@ -68,6 +68,7 @@ import { RESEAUX, CONTACTS } from '../data/elus';
   import { resetDemo, toast } from '../lib/store';
   document.getElementById('reset-demo')?.addEventListener('click', () => {
     resetDemo();
+    try { localStorage.removeItem('mb:consent'); } catch (e) {}
     toast('Données de démonstration réinitialisées', 'success');
     setTimeout(() => location.reload(), 700);
   });

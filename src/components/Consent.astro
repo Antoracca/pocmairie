@@ -1,0 +1,135 @@
+---
+// Consentement à l'ouverture du site : affiché une seule fois, choix mémorisé dans le navigateur.
+---
+<div class="consent" id="consent" role="dialog" aria-modal="true" aria-labelledby="consent-t" hidden>
+  <div class="c-box">
+    <img src="/images/logo-bangui.png" width="48" height="48" alt="" />
+    <h2 id="consent-t">Vos données, votre choix</h2>
+    <p>
+      Pour suivre vos démarches, le portail de la Mairie enregistre quelques informations sur votre téléphone : votre session,
+      vos brouillons de formulaire et votre commune. Rien n’est revendu ni partagé en dehors des services municipaux.
+    </p>
+
+    <details class="c-more">
+      <summary>Personnaliser</summary>
+      <label class="c-opt">
+        <input type="checkbox" checked disabled />
+        <span><b>Nécessaires</b>Connexion, dossiers, brouillons et mode hors connexion. Toujours actifs.</span>
+      </label>
+      <label class="c-opt">
+        <input type="checkbox" id="c-stats" />
+        <span><b>Mesure d’audience</b>Statistiques anonymes pour améliorer le service.</span>
+      </label>
+      <label class="c-opt">
+        <input type="checkbox" id="c-notif" />
+        <span><b>Rappels par SMS</b>Être prévenu des campagnes de la mairie dans votre quartier.</span>
+      </label>
+      <button type="button" class="btn btn-secondary btn-block" id="c-save">Enregistrer mes choix</button>
+    </details>
+
+    <div class="c-actions">
+      <button type="button" class="btn btn-ghost" id="c-refuse">Nécessaires seulement</button>
+      <button type="button" class="btn btn-primary" id="c-accept">Tout accepter</button>
+    </div>
+  </div>
+</div>
+
+<script is:inline>
+  (function () {
+    var KEY = 'mb:consent';
+    var el = document.getElementById('consent');
+    if (!el) return;
+    try { if (localStorage.getItem(KEY)) return; } catch (e) { return; }
+    function save(stats, notif) {
+      try { localStorage.setItem(KEY, JSON.stringify({ stats: stats, notif: notif, date: new Date().toISOString() })); } catch (e) {}
+      el.classList.remove('in');
+      setTimeout(function () { el.hidden = true; }, 300);
+    }
+    document.getElementById('c-accept').onclick = function () { save(true, true); };
+    document.getElementById('c-refuse').onclick = function () { save(false, false); };
+    document.getElementById('c-save').onclick = function () {
+      save(document.getElementById('c-stats').checked, document.getElementById('c-notif').checked);
+    };
+    // Après l'écran de chargement s'il est affiché
+    var splash = document.getElementById('splash') && !document.documentElement.classList.contains('no-splash');
+    setTimeout(function () {
+      el.hidden = false;
+      requestAnimationFrame(function () { el.classList.add('in'); });
+    }, splash ? 5600 : 600);
+  })();
+</script>
+
+<style>
+  .consent {
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    background: rgba(4, 48, 26, 0);
+    transition: background 0.3s ease;
+  }
+  .consent[hidden] { display: none; }
+  .consent.in { background: rgba(4, 48, 26, 0.45); }
+  .c-box {
+    width: 100%;
+    max-width: 520px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 26px 22px calc(22px + var(--safe-bottom));
+    background: #fff;
+    border-radius: 22px 22px 0 0;
+    transform: translateY(100%);
+    transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .consent.in .c-box { transform: none; }
+  @media (min-width: 640px) {
+    .consent { align-items: center; }
+    .c-box { border-radius: 22px; padding: 32px; }
+  }
+  .c-box img { display: block; width: 48px; height: 48px; }
+  .c-box h2 {
+    margin-top: 14px;
+    font-size: 24px;
+    font-weight: 300;
+    letter-spacing: -0.5px;
+  }
+  .c-box > p {
+    margin: 10px 0 0;
+    font-size: 14.5px;
+    line-height: 1.55;
+    color: var(--ink-2);
+  }
+  .c-more { margin-top: 14px; }
+  .c-more summary {
+    cursor: pointer;
+    font-size: 14.5px;
+    font-weight: 500;
+    color: var(--bangui-deep);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    list-style: none;
+  }
+  .c-more summary::-webkit-details-marker { display: none; }
+  .c-opt {
+    display: flex;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--hairline);
+    font-size: 13.5px;
+    color: var(--ink-mute);
+    line-height: 1.4;
+  }
+  .c-opt:first-of-type { margin-top: 8px; }
+  .c-opt input { width: 20px; height: 20px; margin-top: 1px; accent-color: var(--bangui); flex-shrink: 0; }
+  .c-opt b { display: block; color: var(--ink); font-weight: 600; font-size: 14.5px; }
+  #c-save { margin-top: 14px; }
+  .c-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 20px;
+  }
+  .c-actions .btn { justify-content: center; padding-left: 8px; padding-right: 8px; }
+</style>
