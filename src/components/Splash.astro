@@ -17,8 +17,11 @@
     var s = document.getElementById('splash');
     if (!s || document.documentElement.classList.contains('no-splash')) return;
     var t0 = Date.now();
+    var done = false;
     function hide() {
-      var wait = Math.max(0, 1400 - (Date.now() - t0));
+      if (done) return;
+      done = true;
+      var wait = Math.max(0, 5000 - (Date.now() - t0)); // écran de chargement affiché 5 s
       setTimeout(function () {
         s.classList.add('out');
         try { sessionStorage.setItem('mb:splash', '1'); } catch (e) {}
@@ -27,7 +30,7 @@
     }
     if (document.readyState === 'complete') hide();
     else addEventListener('load', hide);
-    setTimeout(hide, 3200); // sécurité réseau lent : jamais bloquant
+    setTimeout(hide, 5000);
   })();
 </script>
 
