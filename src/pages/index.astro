@@ -76,6 +76,44 @@ const quick = [
     </ul>
   </section>
 
+  <!-- NOS ÉLUS -->
+  <section class="elus only-bangui" aria-labelledby="elus-t">
+    <div class="container">
+      <h2 class="elus-t" id="elus-t">Qui sont <span>nos élus&nbsp;?</span></h2>
+      <div class="mx">
+        <div class="disc big"><img src="/images/elus/bangui-maire-rond.webp" alt={`${maire.nom}, maire de Bangui`} width="560" height="560" loading="lazy" decoding="async" /></div>
+        <div class="mx-txt">
+          <p class="eyebrow">Madame la Maire</p>
+          <h3 class="mx-name">Prisca Roseline <span>Mano</span></h3>
+          <p class="mx-role">Maire de la Ville de Bangui</p>
+          <dl class="mx-facts">
+            <div><dt>1<sup>re</sup></dt><dd>femme élue maire de Bangui</dd></div>
+            <div><dt class="tnum">38 ans</dt><dd>sans maire élu à Bangui avant elle</dd></div>
+            <div><dt class="tnum">7 ans</dt><dd>de mandat, depuis le 19 juin 2026</dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="team-t">L’équipe municipale</p>
+      <div class="team-list">
+        {ELUS.bangui.adjoints.map((a) => (
+          <figure class="tm">
+            <div class="disc">{a.photo && <img src={a.photo} alt={a.nom ?? a.fonction} width="560" height="560" loading="lazy" decoding="async" />}</div>
+            <figcaption><b>{a.nom}</b><span>{a.fonction}</span></figcaption>
+          </figure>
+        ))}
+      </div>
+      <div class="elus-cta"><a href="/mairie" class="btn btn-primary">Découvrir l’équipe municipale <Icon name="arrowRight" size={18} /></a></div>
+    </div>
+  </section>
+  <section class="section section-dark only-bimbo">
+    <div class="container">
+      <p class="eyebrow">L’équipe municipale</p>
+      <h2 class="display-lg" style="margin-top:10px">Une commune qui se modernise, au service de chaque habitant de Bimbo.</h2>
+      <div style="margin-top:28px"><EluCard elu={ELUS.bimbo.maire} size="lg" dark /></div>
+      <a href="/mairie" class="btn btn-white" style="margin-top:28px">Découvrir l’équipe municipale <Icon name="arrowRight" size={18} /></a>
+    </div>
+  </section>
+
   <!-- POPULAIRES -->
   <section class="section">
     <div class="container">
@@ -170,44 +208,6 @@ const quick = [
           <p class="mute">Un SMS vous prévient à chaque étape. Votre document porte un QR code infalsifiable.</p>
         </li>
       </ol>
-    </div>
-  </section>
-
-  <!-- NOS ÉLUS -->
-  <section class="elus only-bangui" aria-labelledby="elus-t">
-    <div class="container">
-      <h2 class="elus-t" id="elus-t">Qui sont <span>nos élus&nbsp;?</span></h2>
-      <div class="mx">
-        <div class="disc big"><img src="/images/elus/bangui-maire-rond.webp" alt={`${maire.nom}, maire de Bangui`} width="560" height="560" loading="lazy" decoding="async" /></div>
-        <div class="mx-txt">
-          <p class="eyebrow">Madame la Maire</p>
-          <h3 class="mx-name">Prisca Roseline <span>Mano</span></h3>
-          <p class="mx-role">Maire de la Ville de Bangui</p>
-          <dl class="mx-facts">
-            <div><dt>1<sup>re</sup></dt><dd>femme élue maire de Bangui</dd></div>
-            <div><dt class="tnum">38 ans</dt><dd>sans maire élu à Bangui avant elle</dd></div>
-            <div><dt class="tnum">7 ans</dt><dd>de mandat, depuis le 19 juin 2026</dd></div>
-          </dl>
-        </div>
-      </div>
-      <p class="team-t">L’équipe municipale</p>
-      <div class="team-list">
-        {ELUS.bangui.adjoints.map((a) => (
-          <figure class="tm">
-            <div class="disc">{a.photo && <img src={a.photo} alt={a.nom ?? a.fonction} width="560" height="560" loading="lazy" decoding="async" />}</div>
-            <figcaption><b>{a.nom}</b><span>{a.fonction}</span></figcaption>
-          </figure>
-        ))}
-      </div>
-      <div class="elus-cta"><a href="/mairie" class="btn btn-primary">Découvrir l’équipe municipale <Icon name="arrowRight" size={18} /></a></div>
-    </div>
-  </section>
-  <section class="section section-dark only-bimbo">
-    <div class="container">
-      <p class="eyebrow">L’équipe municipale</p>
-      <h2 class="display-lg" style="margin-top:10px">Une commune qui se modernise, au service de chaque habitant de Bimbo.</h2>
-      <div style="margin-top:28px"><EluCard elu={ELUS.bimbo.maire} size="lg" dark /></div>
-      <a href="/mairie" class="btn btn-white" style="margin-top:28px">Découvrir l’équipe municipale <Icon name="arrowRight" size={18} /></a>
     </div>
   </section>
 

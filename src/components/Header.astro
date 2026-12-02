@@ -29,6 +29,7 @@ const isActive = (href: string) => path === href || path.startsWith(href + '/');
         <span class="badge" id="notif-badge" hidden></span>
       </a>
       <a href="/mon-espace" class="avatar auth-only" id="hdr-avatar" aria-label="Mon espace">··</a>
+      <button type="button" class="icon-btn auth-only logout-btn" id="hdr-logout" aria-label="Se déconnecter" title="Se déconnecter"><Icon name="logout" size={20} /></button>
       <a href="/connexion" class="btn btn-ghost btn-sm guest-only hide-xs">Se connecter</a>
       <a href="/inscription" class="btn btn-primary btn-sm guest-only">Créer un compte</a>
     </div>
@@ -49,7 +50,11 @@ const isActive = (href: string) => path === href || path.startsWith(href + '/');
 </header>
 
 <script>
-  import { currentUser, listNotifs, setCommune, ensureSeed } from '../lib/store';
+  import { currentUser, listNotifs, setCommune, ensureSeed, logout } from '../lib/store';
+  document.getElementById('hdr-logout')?.addEventListener('click', () => {
+    logout();
+    location.href = '/';
+  });
 
   function refresh() {
     ensureSeed();
@@ -195,6 +200,15 @@ const isActive = (href: string) => path === href || path.startsWith(href + '/');
   }
   .badge[hidden] {
     display: none;
+  }
+  .logout-btn {
+    border: 0;
+    background: none;
+    cursor: pointer;
+    color: var(--ink-mute);
+  }
+  .logout-btn:hover {
+    color: var(--danger);
   }
   .avatar {
     display: grid;
