@@ -965,8 +965,11 @@ const quick = [
     color: var(--bangui);
     line-height: 1;
   }
+  .acc summary::after {
+    transition: transform 0.2s ease;
+  }
   .acc[open] summary::after {
-    content: '−';
+    transform: rotate(45deg);
   }
   .acc-n {
     margin-left: auto;
@@ -1024,8 +1027,11 @@ const quick = [
     color: var(--bangui);
     line-height: 1;
   }
+  .acc summary::after {
+    transition: transform 0.2s ease;
+  }
   .acc[open] summary::after {
-    content: '−';
+    transform: rotate(45deg);
   }
   .acc-n {
     margin-left: auto;

@@ -108,7 +108,7 @@ const ord = (n: number) => (n === 1 ? '1er' : `${n}e`);
           <p class="eyebrow">Histoire</p>
           <h2 class="display-lg">Ils ont dirigé la ville</h2>
           <ol class="histo">
-            <li class="now"><b>{b.maire.nom}</b><span>Maire élue · 2026 –</span></li>
+            <li class="now"><b>{b.maire.nom}</b><span>Maire élue depuis 2026</span></li>
             {b.historique.map((h) => <li><b>{h.nom}</b><span>{h.fonction} · {h.depuis}</span></li>)}
           </ol>
         </div>
@@ -149,7 +149,7 @@ const ord = (n: number) => (n === 1 ? '1er' : `${n}e`);
           <p class="eyebrow">Histoire</p>
           <h2 class="display-lg">Ils ont dirigé la commune</h2>
           <ol class="histo">
-            <li class="now"><b>{m.maire.nom}</b><span>Maire · 2026 –</span></li>
+            <li class="now"><b>{m.maire.nom}</b><span>Maire depuis 2026</span></li>
             {m.historique.map((h) => <li><b>{h.nom}</b><span>{h.fonction} · {h.depuis}</span></li>)}
           </ol>
           <ul class="contact">

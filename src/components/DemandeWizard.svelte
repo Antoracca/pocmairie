@@ -17,7 +17,7 @@
   let donnees: Record<string, string> = $state({});
   let pieces: (string | null)[] = $state([]);
   let retrait = $state('');
-  let paiement = $state(service.montant ? 'Orange Money' : '—');
+  let paiement = $state(service.montant ? 'Orange Money' : 'Aucun');
   let telPaiement = $state('');
   let payStatus: 'idle' | 'pending' | 'ok' = $state('idle');
   let accepte = $state(false);
@@ -30,8 +30,8 @@
 
   let lieux = $derived(
     commune === 'bimbo'
-      ? ['Mairie de Bimbo — guichet unique', 'Centre d’état civil secondaire de Bimbo', 'Livraison à domicile (+1 000 FCFA)']
-      : ['Hôtel de ville — centre principal', ...ARR.map((a) => `Mairie du ${a}`), 'Livraison à domicile (+1 000 FCFA)'],
+      ? ['Mairie de Bimbo, guichet unique', 'Centre d’état civil secondaire de Bimbo', 'Livraison à domicile (+1 000 FCFA)']
+      : ['Hôtel de ville, centre principal', ...ARR.map((a) => `Mairie du ${a}`), 'Livraison à domicile (+1 000 FCFA)'],
   );
   let total = $derived(service.montant + (retrait.startsWith('Livraison') ? 1000 : 0));
 
@@ -130,7 +130,7 @@
     sending = true;
     setTimeout(() => {
       const pay = !service.montant
-        ? { mode: '—', montant: 0, statut: 'gratuit' as const }
+        ? { mode: 'Gratuit', montant: 0, statut: 'gratuit' as const }
         : paiement === 'Au guichet'
           ? { mode: 'Au guichet', montant: total, statut: 'attente' as const }
           : { mode: paiement, montant: total, statut: 'paye' as const, reference: (paiement === 'Orange Money' ? 'OM' : paiement.startsWith('Telecel') ? 'TM' : 'MV') + Math.floor(1e8 + Math.random() * 9e8) };
@@ -245,7 +245,7 @@
           <div class="field">
             <label for="d-arr">{commune === 'bimbo' ? 'Secteur' : 'Arrondissement'}</label>
             <select id="d-arr" class="select" bind:value={demandeur.arrondissement}>
-              <option value="">— Choisir —</option>
+              <option value="">Choisir…</option>
               {#if commune === 'bimbo'}
                 {#each ['Bimbo centre', 'Bimbo 2', 'Bimbo 3', 'Bimbo 4', 'Bimbo 5', 'Autre'] as a}<option>{a}</option>{/each}
               {:else}
@@ -325,7 +325,7 @@
             <span>Total à payer</span>
             <b class="tnum">{fcfa(total)}</b>
           </div>
-          {#if service.indicatif}<p class="caption" style="margin:-6px 0 12px">Montant indicatif pour la démonstration — barème officiel à confirmer par la mairie.</p>{/if}
+          {#if service.indicatif}<p class="caption" style="margin:-6px 0 12px">Montant indicatif pour la démonstration. Barème officiel à confirmer par la mairie.</p>{/if}
           <div class="pays" role="radiogroup" aria-label="Mode de paiement">
             {#each [{ k: 'Orange Money', c: '#ff7900', s: 'OM' }, { k: 'Telecel Money', c: '#e30613', s: 'TM' }, { k: 'Moov Africa Money', c: '#0066b3', s: 'MV' }, { k: 'Au guichet', c: '#1c1e54', s: 'G' }] as p}
               <button type="button" role="radio" aria-checked={paiement === p.k} class="pay" onclick={() => { paiement = p.k; payStatus = 'idle'; }} disabled={payStatus === 'pending'}>
@@ -338,7 +338,7 @@
           {#if paiement !== 'Au guichet'}
             <div class="mm card">
               {#if payStatus === 'ok'}
-                <div class="paid"><Icon name="checkCircle" size={22} /> <span>Paiement confirmé — <b class="tnum">{fcfa(total)}</b> via {paiement}</span></div>
+                <div class="paid"><Icon name="checkCircle" size={22} /> <span>Paiement confirmé : <b class="tnum">{fcfa(total)}</b> via {paiement}</span></div>
               {:else if payStatus === 'pending'}
                 <div class="pending">
                   <span class="spin"></span>
@@ -357,7 +357,7 @@
                   {#if errors.telPay}<span class="error-text">{errors.telPay}</span>{/if}
                 </div>
                 <button type="button" class="btn btn-primary btn-block" style="margin-top:12px" onclick={payer}>Payer {fcfa(total)}</button>
-                <p class="caption center">Paiement simulé — aucune somme n’est débitée (démonstration).</p>
+                <p class="caption center">Paiement simulé, aucune somme n’est débitée (démonstration).</p>
               {/if}
             </div>
           {:else}

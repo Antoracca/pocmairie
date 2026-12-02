@@ -86,14 +86,14 @@
   {#if aCompleter.length}
     <a class="alert" href={`/mon-espace/demande?ref=${aCompleter[0].ref}`}>
       <Icon name="alert" size={20} />
-      <span><b>Action requise :</b> {aCompleter[0].serviceTitre} — une pièce est à compléter.</span>
+      <span><b>Action requise :</b> {aCompleter[0].serviceTitre} : une pièce est à compléter.</span>
       <Icon name="chevronRight" size={18} />
     </a>
   {/if}
   {#if prets.length}
     <a class="alert ok" href={`/mon-espace/demande?ref=${prets[0].ref}`}>
       <Icon name="checkCircle" size={20} />
-      <span><b>Prêt à retirer :</b> {prets[0].serviceTitre} — {prets[0].retrait.lieu}.</span>
+      <span><b>Prêt à retirer :</b> {prets[0].serviceTitre}, {prets[0].retrait.lieu}.</span>
       <Icon name="chevronRight" size={18} />
     </a>
   {/if}

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   « Back-end » simulé du POC — tout est stocké dans le navigateur
+   « Back-end » simulé du POC, tout est stocké dans le navigateur
    (localStorage). Même API que celle qu'exposera la future API REST :
    remplacer ce fichier par des appels fetch() suffira.
    ========================================================================== */
@@ -189,7 +189,7 @@ function seed() {
     })),
     donnees: {},
     pieces: ['Pièce d’identité.jpg'],
-    paiement: { mode: montant ? 'Orange Money' : '—', montant, statut: montant ? 'paye' : 'gratuit', reference: montant ? 'OM' + Math.floor(1e8 + Math.random() * 9e8) : undefined },
+    paiement: { mode: montant ? 'Orange Money' : 'Gratuit', montant, statut: montant ? 'paye' : 'gratuit', reference: montant ? 'OM' + Math.floor(1e8 + Math.random() * 9e8) : undefined },
     retrait: { mode: 'Guichet', lieu: 'Mairie du 4e arrondissement' },
     createdAt: daysAgo(hist[0][1], 3),
     updatedAt: daysAgo(hist[hist.length - 1][1], 3),
@@ -202,7 +202,7 @@ function seed() {
       ['soumise', 3],
       ['en_instruction', 2, 'Registre de 1994 retrouvé'],
       ['validee', 1],
-      ['prete', 0, 'Disponible au guichet 2 — se munir de la pièce d’identité'],
+      ['prete', 0, 'Disponible au guichet 2, se munir de la pièce d’identité'],
     ], 1000),
     mk('BG-2026-017902', 'certificat-de-residence', 'Certificat de résidence', 'etat-civil', 'en_instruction', [
       ['soumise', 1],
@@ -219,7 +219,7 @@ function seed() {
       ['validee', 35],
       ['prete', 34],
       ['delivree', 30, 'Remis en main propre'],
-    ], 25000, { retrait: { mode: 'Guichet', lieu: 'Hôtel de ville — Recettes municipales' } }),
+    ], 25000, { retrait: { mode: 'Guichet', lieu: 'Hôtel de ville, Recettes municipales' } }),
   ];
 
   // Un dossier public (sans compte) pour tester le suivi par numéro
@@ -236,7 +236,7 @@ function seed() {
   const notifs: Notification[] = [
     { id: uid(), userId: 'u-demo', titre: 'Document prêt', message: 'Votre copie d’acte de naissance BG-2026-018243 est prête au guichet 2 de la mairie du 4e.', date: daysAgo(0, 1), lu: false, lien: '/mon-espace/demande?ref=BG-2026-018243', canal: 'sms' },
     { id: uid(), userId: 'u-demo', titre: 'Pièce à compléter', message: 'Dossier BG-2026-016655 : la copie de votre pièce d’identité est illisible.', date: daysAgo(4), lu: false, lien: '/mon-espace/demande?ref=BG-2026-016655', canal: 'sms' },
-    { id: uid(), userId: 'u-demo', titre: 'Campagne de salubrité', message: 'Grand nettoyage du 4e arrondissement samedi 7h–11h. Participez !', date: daysAgo(5), lu: true, canal: 'app' },
+    { id: uid(), userId: 'u-demo', titre: 'Campagne de salubrité', message: 'Grand nettoyage du 4e arrondissement samedi 7h à 11h. Participez !', date: daysAgo(5), lu: true, canal: 'app' },
   ];
 
   const signalements: Signalement[] = [
@@ -395,7 +395,7 @@ export function simulerAvancement(ref: string): Demande | null {
   }
   const notes: Partial<Record<Statut, string>> = {
     en_instruction: 'Dossier pris en charge par un agent',
-    validee: 'Vérification terminée — document en cours de signature',
+    validee: 'Vérification terminée, document en cours de signature',
     prete: `Disponible : ${d.retrait.lieu}`,
     delivree: 'Document remis au demandeur',
   };
@@ -473,7 +473,7 @@ export function createRdv(r: Omit<RendezVous, 'ref' | 'statut' | 'userId'>): Ren
   const rv: RendezVous = { ...r, ref: 'RV-' + (3392 + all.length), statut: 'confirme', userId: me.id };
   all.push(rv);
   write(K.rdv, all);
-  pushNotif(me.id, 'Rendez-vous confirmé', `${rv.motif} — ${new Date(rv.date).toLocaleDateString('fr-FR')} à ${rv.creneau}, ${rv.lieu}.`, 'sms');
+  pushNotif(me.id, 'Rendez-vous confirmé', `${rv.motif}, ${new Date(rv.date).toLocaleDateString('fr-FR')} à ${rv.creneau}, ${rv.lieu}.`, 'sms');
   return rv;
 }
 export function annulerRdv(ref: string) {

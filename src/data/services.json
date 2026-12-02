@@ -221,7 +221,7 @@
     "service": "Service de l'état civil / secrétariat de la mairie",
     "public": ["citoyen"],
     "en_ligne": "bientot",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "certificat-de-residence",
@@ -235,7 +235,7 @@
     "service": "Secrétariat général / mairie d'arrondissement",
     "public": ["citoyen"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "certificat-celibat",
@@ -249,7 +249,7 @@
     "service": "Service de l'état civil",
     "public": ["citoyen"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "certificat-non-remariage",
@@ -263,7 +263,7 @@
     "service": "Service de l'état civil",
     "public": ["citoyen"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "certificat-vie-et-charge",
@@ -277,7 +277,7 @@
     "service": "Service de l'état civil",
     "public": ["citoyen"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "autorisation-parentale",
@@ -291,7 +291,7 @@
     "service": "Secrétariat de la mairie (légalisations)",
     "public": ["citoyen"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "legalisation-signature",
@@ -305,7 +305,7 @@
     "service": "Secrétariat de la mairie (légalisations)",
     "public": ["citoyen", "entreprise", "association"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "certification-conforme-copies",
@@ -319,7 +319,7 @@
     "service": "Secrétariat de la mairie",
     "public": ["citoyen", "entreprise", "association"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "certificat-nationalite",
@@ -330,7 +330,7 @@
     "delai": "Variable",
     "cout_fcfa": null,
     "cout_note": "Frais de justice ; montant non trouvé. Indicatif.",
-    "service": "Tribunal (juge de paix / Tribunal de grande instance de Bangui) – hors mairie",
+    "service": "Tribunal (juge de paix / Tribunal de grande instance de Bangui), hors mairie",
     "public": ["citoyen"],
     "en_ligne": "bientot",
     "source": "Code de la nationalité centrafricaine, loi n°61.212 modifiée, art. 95-98 ; Tchadinfos (17/10/2025) sur un certificat délivré par le TGI de Bangui ; Osiris (15/10/2026)"
@@ -347,7 +347,7 @@
     "service": "Services techniques municipaux / Ministère chargé de l'urbanisme",
     "public": ["citoyen", "entreprise", "association"],
     "en_ligne": "disponible",
-    "source": "FAOLEX, texte d'urbanisme RCA (caf44474) – à vérifier ; benchmark Kigali BPMIS/Kubaka et Maroc Rokhas"
+    "source": "FAOLEX, texte d'urbanisme RCA (caf44474), à vérifier ; benchmark Kigali BPMIS/Kubaka et Maroc Rokhas"
   },
   {
     "id": "certificat-urbanisme",
@@ -361,7 +361,7 @@
     "service": "Services techniques municipaux / urbanisme",
     "public": ["citoyen", "entreprise"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "permis-de-demolir",
@@ -375,7 +375,7 @@
     "service": "Services techniques municipaux / urbanisme",
     "public": ["citoyen", "entreprise"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "certificat-alignement",
@@ -389,7 +389,7 @@
     "service": "Services techniques municipaux (voirie)",
     "public": ["citoyen", "entreprise"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "certificat-conformite-construction",
@@ -403,7 +403,7 @@
     "service": "Services techniques municipaux / urbanisme",
     "public": ["citoyen", "entreprise"],
     "en_ligne": "bientot",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "attribution-parcelle-municipale",
@@ -417,7 +417,7 @@
     "service": "Service des domaines / affaires foncières de la mairie",
     "public": ["citoyen", "entreprise", "association"],
     "en_ligne": "bientot",
-    "source": "Loi n°20.008 du 7 avril 2020 sur les collectivités territoriales (FAOLEX) – compétences communales ; procédure à confirmer"
+    "source": "Loi n°20.008 du 7 avril 2020 sur les collectivités territoriales (FAOLEX), compétences communales ; procédure à confirmer"
   },
   {
     "id": "attestation-adresse",
@@ -487,7 +487,7 @@
     "service": "Service des recettes municipales",
     "public": ["entreprise", "association"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "taxe-enlevement-ordures",
@@ -501,7 +501,7 @@
     "service": "Service des recettes / service d'hygiène",
     "public": ["citoyen", "entreprise"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "occupation-domaine-public",
@@ -515,7 +515,7 @@
     "service": "Service de la voirie / recettes municipales",
     "public": ["citoyen", "entreprise", "association"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "paiement-avis-recette",
@@ -571,7 +571,7 @@
     "service": "Service des recettes / transports",
     "public": ["citoyen", "entreprise"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "signalement-depot-ordures",
@@ -599,7 +599,7 @@
     "service": "Service d'hygiène / opérateurs agréés",
     "public": ["citoyen", "entreprise"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "certificat-hygiene-salubrite",
@@ -613,7 +613,7 @@
     "service": "Service d'hygiène et de salubrité",
     "public": ["entreprise", "association"],
     "en_ligne": "bientot",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "abattoir-inspection-viande",
@@ -627,7 +627,7 @@
     "service": "Abattoir municipal / service vétérinaire",
     "public": ["entreprise"],
     "en_ligne": "bientot",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "vidange-curage",
@@ -669,7 +669,7 @@
     "service": "Cabinet du maire / police municipale",
     "public": ["citoyen", "entreprise", "association"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "autorisation-evenement-familial-voie-publique",
@@ -683,7 +683,7 @@
     "service": "Mairie d'arrondissement / police municipale",
     "public": ["citoyen"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "location-salle-municipale",
@@ -697,7 +697,7 @@
     "service": "Service des affaires culturelles / gestion du patrimoine",
     "public": ["citoyen", "entreprise", "association"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "permis-inhumer-concession",
@@ -725,7 +725,7 @@
     "service": "Service des cimetières / service d'hygiène",
     "public": ["citoyen"],
     "en_ligne": "bientot",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "autorisation-transport-corps",
@@ -739,7 +739,7 @@
     "service": "Service de l'état civil / service d'hygiène",
     "public": ["citoyen", "entreprise"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "certificat-indigence",
@@ -753,7 +753,7 @@
     "service": "Service des affaires sociales de la mairie",
     "public": ["citoyen"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "demande-aide-sociale",
@@ -767,7 +767,7 @@
     "service": "Service des affaires sociales",
     "public": ["citoyen", "association"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "declaration-ouverture-commerce",
@@ -781,7 +781,7 @@
     "service": "Service du commerce / recettes municipales",
     "public": ["entreprise"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "licence-debit-boissons",
@@ -795,7 +795,7 @@
     "service": "Service du commerce / cabinet du maire",
     "public": ["entreprise"],
     "en_ligne": "bientot",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "autorisation-vente-ambulante",
@@ -809,7 +809,7 @@
     "service": "Service des marchés",
     "public": ["citoyen"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "autorisation-kiosque",
@@ -823,7 +823,7 @@
     "service": "Service de la voirie / commerce",
     "public": ["citoyen", "entreprise"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "attestation-siege-association",
@@ -837,7 +837,7 @@
     "service": "Secrétariat général de la mairie",
     "public": ["association"],
     "en_ligne": "disponible",
-    "source": "Pas de source publique trouvée – fiche indicative à valider par la Mairie"
+    "source": "Pas de source publique trouvée, fiche indicative à valider par la Mairie"
   },
   {
     "id": "rendez-vous-mairie",

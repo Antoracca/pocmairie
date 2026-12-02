@@ -139,7 +139,7 @@
       <div class="ri">
         <div class="ri-main">
           <span class="t">{s.type}</span>
-          <span class="caption">{s.quartier ?? '—'} · {s.commune === 'bimbo' ? 'Bimbo' : 'Bangui'} · {relatif(s.date)}</span>
+          <span class="caption">{s.quartier ?? 'Quartier non précisé'} · {s.commune === 'bimbo' ? 'Bimbo' : 'Bangui'} · {relatif(s.date)}</span>
           {#if s.description}<span class="d">{s.description}</span>{/if}
         </div>
         <div class="ri-side">

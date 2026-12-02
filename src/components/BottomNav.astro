@@ -44,16 +44,8 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path === href 
     font-weight: 500;
   }
   .bnav a.active {
-    color: var(--primary);
-  }
-  .bnav a.active::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    width: 28px;
-    height: 3px;
-    border-radius: 0 0 3px 3px;
-    background: var(--primary);
+    color: var(--bangui-deep);
+    font-weight: 700;
   }
   .bnav a:active {
     transform: scale(0.94);

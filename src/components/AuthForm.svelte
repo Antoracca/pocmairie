@@ -173,7 +173,7 @@
             <span class="cc">+236</span>
             <input id="rtel" class="input" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="72 00 00 00" bind:value={tel} required />
           </div>
-          <span class="hint">Orange, Telecel ou Moov — vous recevrez un code par SMS.</span>
+          <span class="hint">Orange, Telecel ou Moov : vous recevrez un code par SMS.</span>
         </div>
         {#if error}<p class="err"><Icon name="alert" size={16} /> {error}</p>{/if}
         <button class="btn btn-primary btn-block" type="submit">Recevoir le code</button>
@@ -208,7 +208,7 @@
           <div class="field">
             <label for="ar">{form.commune === 'bimbo' ? 'Secteur' : 'Arrondissement'}</label>
             <select id="ar" class="select" bind:value={form.arrondissement}>
-              <option value="">— Choisir —</option>
+              <option value="">Choisir…</option>
               {#if form.commune === 'bimbo'}{#each ['Bimbo centre', 'Bimbo 2', 'Bimbo 3', 'Bimbo 4', 'Bimbo 5'] as a}<option>{a}</option>{/each}{:else}{#each ARR as a}<option>{a}</option>{/each}{/if}
             </select>
           </div>

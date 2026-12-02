@@ -94,7 +94,6 @@
 {#each groups as g (g.c)}
   <section class="grp">
     <h2 class="grp-h">
-      <span class="dot"></span>
       {categories[g.c].label}
       <span class="caption">{g.items.length}</span>
     </h2>
@@ -106,9 +105,9 @@
             <span class="t">{s.titre}</span>
             <span class="meta">
               {#if s.en_ligne === 'bientot'}
-                <span class="pill pill-soon">Bientôt en ligne</span>
+                <span class="pill pill-soon">Bientôt</span>
               {:else}
-                <span class="pill pill-success pill-dot">En ligne</span>
+                <span class="pill pill-success">Disponible en ligne</span>
               {/if}
               <span class="tnum">{fmt(s.montant)}</span>
             </span>

@@ -10,7 +10,7 @@ const { s } = Astro.props as { s: Service };
 const svc = { id: s.id, titre: s.titre, categorie: s.categorie, pieces: s.pieces, montant: montant(s), indicatif: montantEstIndicatif(s), delai: s.delai, service: s.service };
 ---
 
-<Layout title={`Demande — ${s.titre}`} hideFooter>
+<Layout title={`Demande · ${s.titre}`} hideFooter>
   <section class="container head">
     <nav class="breadcrumb"><a href="/services">Démarches</a><span>/</span><a href={`/services/${s.id}`}>{CATEGORIES[s.categorie].label}</a></nav>
     <h1 class="display-lg">{s.titre}</h1>

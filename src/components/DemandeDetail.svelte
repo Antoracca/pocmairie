@@ -65,7 +65,7 @@
       <div><dt>Retrait</dt><dd>{d.retrait.lieu}</dd></div>
       <div><dt>Paiement</dt><dd class="tnum">{d.paiement.statut === 'gratuit' ? 'Gratuit' : `${fcfa(d.paiement.montant)} · ${d.paiement.statut === 'paye' ? 'payé (' + d.paiement.mode + ')' : 'à régler'}`}</dd></div>
       {#if d.paiement.reference}<div><dt>Transaction</dt><dd class="tnum">{d.paiement.reference}</dd></div>{/if}
-      <div><dt>Pièces</dt><dd>{d.pieces.join(', ') || '—'}</dd></div>
+      <div><dt>Pièces</dt><dd>{d.pieces.join(', ') || 'Aucune'}</dd></div>
     </dl>
   {/if}
 

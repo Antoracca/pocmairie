@@ -44,7 +44,7 @@
     <span class="ok-ico"><Icon name="calendar" size={30} /></span>
     <h2 class="display-md">Rendez-vous confirmé</h2>
     <p class="big tnum">{new Date(done.date).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })} · {done.creneau}</p>
-    <p class="mute">{done.lieu} — {done.motif}<br />Référence <b class="tnum">{done.ref}</b>. Un rappel SMS vous sera envoyé la veille.</p>
+    <p class="mute">{done.lieu}, {done.motif}<br />Référence <b class="tnum">{done.ref}</b>. Un rappel SMS vous sera envoyé la veille.</p>
     <a class="btn btn-secondary" href="/mon-espace?tab=rdv">Voir mes rendez-vous</a>
   </div>
 {:else}

@@ -34,7 +34,7 @@
 
   const ord = (n: number) => (n === 1 ? '1er' : `${n}e`);
   const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
-  const fmt = (n: number | null) => (n ? new Intl.NumberFormat('fr-FR').format(n) : '—');
+  const fmt = (n: number | null) => (n ? new Intl.NumberFormat('fr-FR').format(n) : 'n.c.');
 
   let allQ = $derived(
     data
@@ -172,7 +172,7 @@
       (p) => whereAmI(p.coords.latitude, p.coords.longitude),
       () => {
         // démo : position fictive à Boy-Rabé (4e)
-        here = 'Position non disponible — démonstration avec un point à Boy-Rabé';
+        here = 'Position non disponible : démonstration avec un point à Boy-Rabé';
         whereAmI(4.3946, 18.5452, true);
       },
       { timeout: 7000 },
@@ -195,7 +195,7 @@
       }
     }
     const zone = f ? (f.properties.numero ? `${ord(f.properties.numero)} arrondissement` : 'Commune de Bimbo') : 'hors des limites connues';
-    here = `${demo ? '(démo) ' : ''}Vous êtes dans le ${zone}, près de ${best?.n ?? '—'}.`.replace('le Commune', 'la commune').replace('le hors', 'hors');
+    here = `${demo ? '(démo) ' : ''}Vous êtes dans le ${zone}, près de ${best?.n ?? 'un quartier'}.`.replace('le Commune', 'la commune').replace('le hors', 'hors');
     L.circleMarker([lat, lon], { radius: 9, color: '#fff', weight: 3, fillColor: '#533afd', fillOpacity: 1 }).addTo(map);
     map.flyTo([lat, lon], 15);
     if (f) {
@@ -260,7 +260,7 @@
       <h2 class="display-md">Commune de Bimbo</h2>
       <div class="facts">
         <div><small>Population (2021)</small><b class="tnum">{fmt(data?.bimbo.population ?? null)}</b></div>
-        <div><small>Quartiers & secteurs</small><b class="tnum">{data?.bimbo.quartiers.length ?? '—'}</b></div>
+        <div><small>Quartiers & secteurs</small><b class="tnum">{data?.bimbo.quartiers.length ?? 'n.c.'}</b></div>
       </div>
       <p class="label">Quartiers & localités</p>
       <div class="qchips">
@@ -275,8 +275,8 @@
       <p class="caption">Maire : <b>{selMaire?.maire ?? 'à confirmer'}</b>{selMaire?.note ? ` · ${selMaire.note}` : ''}</p>
       <div class="facts">
         <div><small>Population (estim.)</small><b class="tnum">{fmt(selArr?.population ?? null)}</b></div>
-        <div><small>Superficie</small><b class="tnum">{selArr?.superficie ? selArr.superficie.toLocaleString('fr-FR') + ' km²' : '—'}</b></div>
-        <div><small>Quartiers</small><b class="tnum">{selArr ? selArr.quartiers.length + selArr.sansCoord.length : '—'}</b></div>
+        <div><small>Superficie</small><b class="tnum">{selArr?.superficie ? selArr.superficie.toLocaleString('fr-FR') + ' km²'  : 'n.c.'}</b></div>
+        <div><small>Quartiers</small><b class="tnum">{selArr ? selArr.quartiers.length + selArr.sansCoord.length  : 'n.c.'}</b></div>
       </div>
       {#if selected === 9}
         <p class="hint-9 caption"><Icon name="info" size={14} /> Le 9e arrondissement (Landja-Mboko) a été créé en 2021 : ses limites officielles ne sont pas encore publiées.</p>

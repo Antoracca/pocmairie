@@ -14,7 +14,7 @@ interface Props {
   bare?: boolean;
 }
 const { title, description = SITE.description, hideFooter = false, bare = false } = Astro.props;
-const fullTitle = title ? `${title} · ${SITE.nom}` : `${SITE.nom} — ${SITE.baseline}`;
+const fullTitle = title ? `${title} · ${SITE.nom}` : `${SITE.nom} · ${SITE.baseline}`;
 ---
 
 <!doctype html>
@@ -50,7 +50,7 @@ const fullTitle = title ? `${title} · ${SITE.nom}` : `${SITE.nom} — ${SITE.ba
     <Splash />
     <a class="skip" href="#main">Aller au contenu</a>
     <div class="offline-bar" id="offline-bar" role="status" hidden>
-      <span>Mode hors connexion — vos démarches seront envoyées dès le retour du réseau.</span>
+      <span>Mode hors connexion : vos démarches seront envoyées dès le retour du réseau.</span>
     </div>
     {!bare && <Header />}
     <main id="main">

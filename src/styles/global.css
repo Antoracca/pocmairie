@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Portail citoyen — Mairie de Bangui
+   Portail citoyen, Mairie de Bangui
    Design system : interprétation du langage Stripe (docs/DESIGN-stripe.md)
    adaptée à la Centrafrique (couleurs du drapeau dans le dégradé).
    ========================================================================== */
@@ -239,22 +239,11 @@ h4 {
   font-weight: 600;
   letter-spacing: 0.9px;
   text-transform: uppercase;
-  color: var(--ink);
-}
-.eyebrow::before {
-  content: '';
-  width: 18px;
-  height: 2px;
-  border-radius: 2px;
-  background: var(--bangui);
+  color: var(--bangui);
 }
 .section-dark .eyebrow,
 .on-dark .eyebrow {
-  color: #fff;
-}
-.section-dark .eyebrow::before,
-.on-dark .eyebrow::before {
-  background: var(--gold);
+  color: var(--gold);
 }
 
 /* Pictos Phosphor duotone : l'aplat (.t) prend la teinte --tint */
@@ -560,56 +549,39 @@ svg .t {
 }
 
 /* ---------- Pastilles ---------- */
+/* Étiquettes : simple texte coloré, sans pastille ni fond */
 .pill {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 4px 10px;
-  border-radius: var(--r-pill);
-  font-size: 12px;
-  font-weight: 500;
+  gap: 5px;
+  font-size: 12.5px;
+  font-weight: 600;
   line-height: 1.2;
-  background: var(--primary-tint);
-  color: var(--primary-deep);
+  color: var(--ink-2);
   white-space: nowrap;
 }
-.pill-dot::before {
-  content: '';
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: currentColor;
-}
-.pill-success {
-  background: var(--success-bg);
-  color: var(--success);
-}
+.pill-success,
 .pill-bangui {
-  background: var(--bangui-soft);
-  color: var(--bangui-deep);
+  color: var(--bangui);
   --tint: var(--bangui-mid);
   --tint-o: 0.3;
 }
 .pill-warning {
-  background: var(--warning-bg);
   color: var(--warning);
 }
 .pill-danger {
-  background: var(--danger-bg);
   color: var(--danger);
 }
 .pill-info {
-  background: var(--info-bg);
   color: var(--info);
 }
 .pill-neutral {
-  background: var(--canvas-soft);
-  color: var(--ink-2);
-  border: 1px solid var(--hairline);
+  color: var(--ink-mute);
 }
 .pill-soon {
-  background: var(--canvas-cream);
-  color: var(--lemon);
+  color: var(--ink-mute);
+  font-weight: 500;
+  font-style: italic;
 }
 
 /* ---------- Formulaires ---------- */
